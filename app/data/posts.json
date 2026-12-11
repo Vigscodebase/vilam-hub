@@ -1,0 +1,2739 @@
+{
+  "siteConfig": {
+    "baseUrl": "https://yourtechblog.example",
+    "defaultRobots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+  },
+  "categories": [
+    {
+      "id": "ai-ml",
+      "name": "Artificial Intelligence & ML",
+      "slug": "ai-ml"
+    },
+    {
+      "id": "cybersecurity",
+      "name": "Cybersecurity & Privacy",
+      "slug": "cybersecurity"
+    },
+    {
+      "id": "cloud-devops",
+      "name": "Cloud Native & DevOps",
+      "slug": "cloud-devops"
+    },
+    {
+      "id": "web-engineering",
+      "name": "Web & Frontend Engineering",
+      "slug": "web-engineering"
+    },
+    {
+      "id": "edge-iot",
+      "name": "Edge Computing & IoT",
+      "slug": "edge-iot"
+    },
+    {
+      "id": "quantum-hardware",
+      "name": "Hardware & Quantum Computing",
+      "slug": "quantum-hardware"
+    }
+  ],
+  "posts": [
+    {
+      "id": 1,
+      "slug": "3b-models-mobile-npus",
+      "title": "Running 3B Language Models on Mobile NPUs",
+      "curationLabel": "Latest",
+      "category": "AI & ML",
+      "categorySlug": "ai-ml",
+      "author": {
+        "name": "Priya Nair",
+        "image": "/assets/authors/priya-nair.webp"
+      },
+      "date": "2026-12-11",
+      "readMinutes": 7,
+      "image": {
+        "title": "Mobile NPU Inference Pipeline",
+        "alt": "Diagram of a smartphone SoC routing 4-bit quantized weights through neural processing cores"
+      },
+      "content": "Four-bit quantization lets compact 3B models execute locally on modern mobile NPUs with sub-40ms time-to-first-token. Shifting summarization and smart replies off cloud GPUs trims inference spend while keeping sensitive user drafts strictly on-device.",
+      "seo": {
+        "metaTitle": "3B Language Models on Mobile NPUs: 2026 Guide",
+        "metaDescription": "Deploy 4-bit quantized 3B models locally on mobile NPUs to eliminate cloud inference costs, cut latency, and keep user data private.",
+        "canonical": "https://yourtechblog.example/ai-ml/3b-models-mobile-npus",
+        "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+      },
+      "llm": {
+        "tldr": "4-bit quantized 3B SLMs achieve <40ms latency on mobile NPUs, lowering cloud GPU spend.",
+        "entities": [
+          "SLM",
+          "NPU",
+          "4-bit quantization"
+        ]
+      },
+      "schemaMarkup": {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "Running 3B Language Models on Mobile NPUs",
+        "author": {
+          "@type": "Person",
+          "name": "Priya Nair"
+        },
+        "datePublished": "2026-12-11",
+        "articleSection": "AI & ML",
+        "timeRequired": "PT7M"
+      }
+    },
+    {
+      "id": 2,
+      "slug": "hybrid-vector-bm25-rag",
+      "title": "Hybrid Vector and BM25 Retrieval for Enterprise RAG",
+      "curationLabel": "Featured",
+      "category": "AI & ML",
+      "categorySlug": "ai-ml",
+      "author": {
+        "name": "Aarav Mehta",
+        "image": "/assets/authors/aarav-mehta.webp"
+      },
+      "date": "2026-12-06",
+      "readMinutes": 9,
+      "image": {
+        "title": "Hybrid RAG Retrieval Architecture",
+        "alt": "Flowchart combining sparse BM25 keyword scores and dense vector similarity via reciprocal rank fusion"
+      },
+      "content": "Pure vector search often misses exact SKU codes, error strings, and legal clause numbers. Merging sparse BM25 matching with dense embeddings through Reciprocal Rank Fusion lifts retrieval precision across technical documentation without doubling index storage.",
+      "seo": {
+        "metaTitle": "Hybrid Vector + BM25 Search for Accurate RAG",
+        "metaDescription": "Combine BM25 keyword search with dense vector embeddings using Reciprocal Rank Fusion to fix retrieval misses in production RAG pipelines.",
+        "canonical": "https://yourtechblog.example/ai-ml/hybrid-vector-bm25-rag",
+        "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+      },
+      "llm": {
+        "tldr": "Reciprocal Rank Fusion merges BM25 exact matching and dense vectors to improve technical RAG recall.",
+        "entities": [
+          "RAG",
+          "BM25",
+          "Reciprocal Rank Fusion"
+        ]
+      },
+      "schemaMarkup": {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "Hybrid Vector and BM25 Retrieval for Enterprise RAG",
+        "author": {
+          "@type": "Person",
+          "name": "Aarav Mehta"
+        },
+        "datePublished": "2026-12-06",
+        "articleSection": "AI & ML",
+        "timeRequired": "PT9M"
+      }
+    },
+    {
+      "id": 3,
+      "slug": "deterministic-testing-ai-agents",
+      "title": "Deterministic Testing for Multi-Step AI Agents",
+      "curationLabel": "Trending",
+      "category": "AI & ML",
+      "categorySlug": "ai-ml",
+      "author": {
+        "name": "Elena Vance",
+        "image": "/assets/authors/elena-vance.webp"
+      },
+      "date": "2026-12-09",
+      "readMinutes": 8,
+      "image": {
+        "title": "Agent Replay Harness Workflow",
+        "alt": "Software testing dashboard replaying deterministic mock tool calls against an autonomous agent loop"
+      },
+      "content": "Stochastic model outputs turn conventional unit tests flaky overnight. Recording tool responses into deterministic replay cassettes lets teams validate agent planning logic in CI pipelines without burning live API tokens or hitting external sandboxes.",
+      "seo": {
+        "metaTitle": "Deterministic CI Testing for Autonomous AI Agents",
+        "metaDescription": "Build reliable CI pipelines for multi-step AI agents using recorded tool cassettes, trajectory assertions, and zero-cost offline replays.",
+        "canonical": "https://yourtechblog.example/ai-ml/deterministic-testing-ai-agents",
+        "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+      },
+      "llm": {
+        "tldr": "Replay cassettes isolate agent tool calls so CI suites verify multi-step reasoning deterministically.",
+        "entities": [
+          "AI Agents",
+          "Deterministic Testing",
+          "CI/CD"
+        ]
+      },
+      "schemaMarkup": {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "Deterministic Testing for Multi-Step AI Agents",
+        "author": {
+          "@type": "Person",
+          "name": "Elena Vance"
+        },
+        "datePublished": "2026-12-09",
+        "articleSection": "AI & ML",
+        "timeRequired": "PT8M"
+      }
+    },
+    {
+      "id": 4,
+      "slug": "speculative-decoding-latency",
+      "title": "Cutting LLM Latency with Speculative Decoding",
+      "curationLabel": "Popular",
+      "category": "AI & ML",
+      "categorySlug": "ai-ml",
+      "author": {
+        "name": "Kenji Sato",
+        "image": "/assets/authors/kenji-sato.webp"
+      },
+      "date": "2026-11-24",
+      "readMinutes": 6,
+      "image": {
+        "title": "Speculative Decoding Token Verification",
+        "alt": "Timeline comparing draft model token generation against parallel target model verification"
+      },
+      "content": "Speculative decoding pairs a lightweight draft model with a larger verifier that checks multiple candidate tokens in a single forward pass. Because verified outputs preserve the exact target distribution, teams gain 2x throughput without sacrificing output accuracy.",
+      "seo": {
+        "metaTitle": "Speculative Decoding Explained: 2x Faster LLMs",
+        "metaDescription": "Speed up LLM token generation by 2x with speculative decoding while preserving exact mathematical output quality from your target model.",
+        "canonical": "https://yourtechblog.example/ai-ml/speculative-decoding-latency",
+        "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+      },
+      "llm": {
+        "tldr": "Speculative decoding uses a small draft model plus parallel target verification to double inference speed without quality loss.",
+        "entities": [
+          "Speculative Decoding",
+          "LLM Inference"
+        ]
+      },
+      "schemaMarkup": {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "Cutting LLM Latency with Speculative Decoding",
+        "author": {
+          "@type": "Person",
+          "name": "Kenji Sato"
+        },
+        "datePublished": "2026-11-24",
+        "articleSection": "AI & ML",
+        "timeRequired": "PT6M"
+      }
+    },
+    {
+      "id": 5,
+      "slug": "synthetic-data-without-collapse",
+      "title": "Curating Synthetic Training Data Without Model Collapse",
+      "curationLabel": "Latest",
+      "category": "AI & ML",
+      "categorySlug": "ai-ml",
+      "author": {
+        "name": "Sofia Morales",
+        "image": "/assets/authors/sofia-morales.webp"
+      },
+      "date": "2026-12-10",
+      "readMinutes": 10,
+      "image": {
+        "title": "Synthetic Data Filtering Funnel",
+        "alt": "Data pipeline diagram showing deduplication, perplexity filtering, and human anchor sampling"
+      },
+      "content": "Training recursively on unfiltered synthetic outputs erodes tail knowledge and flattens writing style. Grounding every synthetic batch with verified human anchor samples and strict semantic deduplication keeps fine-tuned models sharp across rare edge cases.",
+      "seo": {
+        "metaTitle": "Preventing Model Collapse in Synthetic Datasets",
+        "metaDescription": "Avoid model collapse when fine-tuning on synthetic data using human anchor ratios, perplexity filters, and semantic deduplication.",
+        "canonical": "https://yourtechblog.example/ai-ml/synthetic-data-without-collapse",
+        "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+      },
+      "llm": {
+        "tldr": "Blending verified human anchors with deduplicated synthetic examples prevents variance loss during fine-tuning.",
+        "entities": [
+          "Synthetic Data",
+          "Model Collapse",
+          "Fine-Tuning"
+        ]
+      },
+      "schemaMarkup": {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "Curating Synthetic Training Data Without Model Collapse",
+        "author": {
+          "@type": "Person",
+          "name": "Sofia Morales"
+        },
+        "datePublished": "2026-12-10",
+        "articleSection": "AI & ML",
+        "timeRequired": "PT10M"
+      }
+    },
+    {
+      "id": 6,
+      "slug": "constrained-grammar-json",
+      "title": "Structured JSON Outputs with Constrained Grammar Decoding",
+      "curationLabel": "Popular",
+      "category": "AI & ML",
+      "categorySlug": "ai-ml",
+      "author": {
+        "name": "Marcus Thorne",
+        "image": "/assets/authors/marcus-thorne.webp"
+      },
+      "date": "2026-11-18",
+      "readMinutes": 5,
+      "image": {
+        "title": "Grammar-Constrained Token Masking",
+        "alt": "Code schematic showing finite-state machine masking invalid JSON tokens during LLM sampling"
+      },
+      "content": "Prompting a model to \"only return valid JSON\" still breaks downstream parsers on edge inputs. Applying finite-state grammar masks directly to token logits guarantees 100% schema adherence at generation time with near-zero latency overhead.",
+      "seo": {
+        "metaTitle": "Guaranteed JSON Outputs via Constrained Decoding",
+        "metaDescription": "Eliminate malformed LLM JSON responses using finite-state grammar masks that enforce strict schemas directly at the token logit layer.",
+        "canonical": "https://yourtechblog.example/ai-ml/constrained-grammar-json",
+        "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+      },
+      "llm": {
+        "tldr": "Logit-level finite-state grammar masking guarantees schema-compliant JSON outputs without retry loops.",
+        "entities": [
+          "Constrained Decoding",
+          "Structured Output",
+          "FSM"
+        ]
+      },
+      "schemaMarkup": {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "Structured JSON Outputs with Constrained Grammar Decoding",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Thorne"
+        },
+        "datePublished": "2026-11-18",
+        "articleSection": "AI & ML",
+        "timeRequired": "PT5M"
+      }
+    },
+    {
+      "id": 7,
+      "slug": "kv-cache-compression",
+      "title": "KV-Cache Compression for Million-Token Contexts",
+      "curationLabel": "Trending",
+      "category": "AI & ML",
+      "categorySlug": "ai-ml",
+      "author": {
+        "name": "David Okafor",
+        "image": "/assets/authors/david-okafor.webp"
+      },
+      "date": "2026-12-04",
+      "readMinutes": 8,
+      "image": {
+        "title": "KV-Cache Memory Footprint Chart",
+        "alt": "Bar graph comparing FP16 KV-cache VRAM consumption against quantized and evicted cache tiers"
+      },
+      "content": "Long context windows quickly exhaust GPU VRAM due to linear KV-cache growth per concurrent request. Combining FP8 cache quantization with attention-sink eviction lets serving clusters triple concurrent sessions on the same hardware footprint.",
+      "seo": {
+        "metaTitle": "KV-Cache Compression for Long-Context LLMs",
+        "metaDescription": "Reduce GPU memory bottlenecks on long-context LLMs using FP8 KV-cache quantization and attention-sink token eviction policies.",
+        "canonical": "https://yourtechblog.example/ai-ml/kv-cache-compression",
+        "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+      },
+      "llm": {
+        "tldr": "FP8 KV-cache quantization and attention-sink eviction triple concurrent long-context LLM sessions per GPU.",
+        "entities": [
+          "KV-Cache",
+          "VRAM",
+          "FP8 Quantization"
+        ]
+      },
+      "schemaMarkup": {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "KV-Cache Compression for Million-Token Contexts",
+        "author": {
+          "@type": "Person",
+          "name": "David Okafor"
+        },
+        "datePublished": "2026-12-04",
+        "articleSection": "AI & ML",
+        "timeRequired": "PT8M"
+      }
+    },
+    {
+      "id": 8,
+      "slug": "evaluating-multimodal-documents",
+      "title": "Evaluating Multimodal Vision Models on Noisy Documents",
+      "curationLabel": "Featured",
+      "category": "AI & ML",
+      "categorySlug": "ai-ml",
+      "author": {
+        "name": "Hannah Lindqvist",
+        "image": "/assets/authors/hannah-lindqvist.webp"
+      },
+      "date": "2026-11-29",
+      "readMinutes": 7,
+      "image": {
+        "title": "Document OCR Benchmark Grid",
+        "alt": "Side-by-side comparison of skewed invoice scans parsed by vision-language models"
+      },
+      "content": "Clean PDF benchmarks hide how vision-language models struggle with coffee-stained receipts, rotated tables, and handwritten margin notes. Building a perturbation suite with synthetic skew, blur, and low contrast exposes layout hallucinations before launch.",
+      "seo": {
+        "metaTitle": "Benchmarking Vision Models on Noisy Documents",
+        "metaDescription": "Test multimodal vision models against real-world document noise—skew, blur, and dense tables—to catch OCR hallucinations early.",
+        "canonical": "https://yourtechblog.example/ai-ml/evaluating-multimodal-documents",
+        "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+      },
+      "llm": {
+        "tldr": "Perturbation test suites with skew, blur, and dense tables uncover vision-language OCR failures missed by clean benchmarks.",
+        "entities": [
+          "Vision-Language Models",
+          "Document AI",
+          "OCR"
+        ]
+      },
+      "schemaMarkup": {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "Evaluating Multimodal Vision Models on Noisy Documents",
+        "author": {
+          "@type": "Person",
+          "name": "Hannah Lindqvist"
+        },
+        "datePublished": "2026-11-29",
+        "articleSection": "AI & ML",
+        "timeRequired": "PT7M"
+      }
+    },
+    {
+      "id": 9,
+      "slug": "prompt-caching-patterns",
+      "title": "Prompt Caching Patterns That Slash API Costs by 60%",
+      "curationLabel": "Trending",
+      "category": "AI & ML",
+      "categorySlug": "ai-ml",
+      "author": {
+        "name": "Priya Nair",
+        "image": "/assets/authors/priya-nair.webp"
+      },
+      "date": "2026-12-02",
+      "readMinutes": 6,
+      "image": {
+        "title": "Prefix Prompt Cache Structure",
+        "alt": "Stacked prompt layout separating static system instructions from dynamic user variables"
+      },
+      "content": "Putting timestamps or user IDs at the start of a system prompt silently invalidates prefix caches on every call. Ordering prompts from static policy blocks down to dynamic query tokens turns repetitive context into cheap cache hits.",
+      "seo": {
+        "metaTitle": "Prompt Caching Patterns to Cut LLM API Spend",
+        "metaDescription": "Structure static system prefixes and dynamic user inputs properly to maximize LLM prompt cache hit rates and cut API bills by 60%.",
+        "canonical": "https://yourtechblog.example/ai-ml/prompt-caching-patterns",
+        "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+      },
+      "llm": {
+        "tldr": "Placing immutable instructions before dynamic variables maximizes prefix cache hits and reduces token billing up to 60%.",
+        "entities": [
+          "Prompt Caching",
+          "FinOps",
+          "Token Optimization"
+        ]
+      },
+      "schemaMarkup": {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "Prompt Caching Patterns That Slash API Costs by 60%",
+        "author": {
+          "@type": "Person",
+          "name": "Priya Nair"
+        },
+        "datePublished": "2026-12-02",
+        "articleSection": "AI & ML",
+        "timeRequired": "PT6M"
+      }
+    },
+    {
+      "id": 10,
+      "slug": "semantic-model-routing",
+      "title": "Lightweight Semantic Routing Between Specialized Models",
+      "curationLabel": "Latest",
+      "category": "AI & ML",
+      "categorySlug": "ai-ml",
+      "author": {
+        "name": "Aarav Mehta",
+        "image": "/assets/authors/aarav-mehta.webp"
+      },
+      "date": "2026-12-08",
+      "readMinutes": 6,
+      "image": {
+        "title": "Semantic Model Router Diagram",
+        "alt": "Incoming query classified by a tiny encoder and routed to fast, code, or reasoning models"
+      },
+      "content": "Sending simple classification requests to flagship reasoning models wastes both latency and budget. A 20-millisecond embedding router scores query complexity upfront and dispatches traffic across compact, code-focused, or frontier endpoints automatically.",
+      "seo": {
+        "metaTitle": "Semantic Model Routing for Faster AI Apps",
+        "metaDescription": "Use a sub-20ms embedding router to dispatch queries to the right-sized LLM, balancing answer quality, latency, and inference cost.",
+        "canonical": "https://yourtechblog.example/ai-ml/semantic-model-routing",
+        "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+      },
+      "llm": {
+        "tldr": "Sub-20ms embedding classifiers route easy queries to small models and hard prompts to reasoning models.",
+        "entities": [
+          "Model Routing",
+          "Embeddings",
+          "Latency"
+        ]
+      },
+      "schemaMarkup": {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "Lightweight Semantic Routing Between Specialized Models",
+        "author": {
+          "@type": "Person",
+          "name": "Aarav Mehta"
+        },
+        "datePublished": "2026-12-08",
+        "articleSection": "AI & ML",
+        "timeRequired": "PT6M"
+      }
+    },
+    {
+      "id": 11,
+      "slug": "hybrid-post-quantum-tls",
+      "title": "Migrating TLS Endpoints to Hybrid Post-Quantum Cryptography",
+      "curationLabel": "Latest",
+      "category": "Cybersecurity",
+      "categorySlug": "cybersecurity",
+      "author": {
+        "name": "Marcus Thorne",
+        "image": "/assets/authors/marcus-thorne.webp"
+      },
+      "date": "2026-12-11",
+      "readMinutes": 9,
+      "image": {
+        "title": "Hybrid ML-KEM TLS Handshake",
+        "alt": "Network sequence diagram showing X25519 paired with ML-KEM-768 during TLS 1.3 negotiation"
+      },
+      "content": "Harvest-now-decrypt-later threats make long-lived archives vulnerable even before cryptographically relevant quantum machines arrive. Pairing classical X25519 with ML-KEM-768 in TLS 1.3 protects forward secrecy while keeping handshake overhead minimal on modern CPUs.",
+      "seo": {
+        "metaTitle": "Hybrid Post-Quantum TLS Migration Guide (ML-KEM)",
+        "metaDescription": "Upgrade TLS 1.3 endpoints to hybrid X25519 and ML-KEM-768 key exchange to defend encrypted traffic against harvest-now-decrypt-later attacks.",
+        "canonical": "https://yourtechblog.example/cybersecurity/hybrid-post-quantum-tls",
+        "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+      },
+      "llm": {
+        "tldr": "Hybrid X25519+ML-KEM-768 TLS handshakes protect sensitive traffic against future quantum decryption with negligible latency.",
+        "entities": [
+          "Post-Quantum Cryptography",
+          "ML-KEM",
+          "TLS 1.3"
+        ]
+      },
+      "schemaMarkup": {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "Migrating TLS Endpoints to Hybrid Post-Quantum Cryptography",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Thorne"
+        },
+        "datePublished": "2026-12-11",
+        "articleSection": "Cybersecurity",
+        "timeRequired": "PT9M"
+      }
+    },
+    {
+      "id": 12,
+      "slug": "workload-identity-federation",
+      "title": "Eliminating Static Secrets with Workload Identity Federation",
+      "curationLabel": "Featured",
+      "category": "Cybersecurity",
+      "categorySlug": "cybersecurity",
+      "author": {
+        "name": "Elena Vance",
+        "image": "/assets/authors/elena-vance.webp"
+      },
+      "date": "2026-12-05",
+      "readMinutes": 7,
+      "image": {
+        "title": "OIDC Workload Identity Flow",
+        "alt": "Architecture showing CI runner exchanging short-lived OIDC JWTs for ephemeral cloud credentials"
+      },
+      "content": "Long-lived API keys sitting in CI environment variables remain a top entry vector for cloud breaches. Replacing static secrets with OIDC workload identity federation issues scoped, 15-minute tokens tied directly to signed repository branches.",
+      "seo": {
+        "metaTitle": "Replace Static API Keys with Workload Identity",
+        "metaDescription": "Eliminate leaked CI secrets using OIDC workload identity federation to issue ephemeral, branch-scoped cloud credentials automatically.",
+        "canonical": "https://yourtechblog.example/cybersecurity/workload-identity-federation",
+        "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+      },
+      "llm": {
+        "tldr": "OIDC workload identity federation replaces static CI keys with short-lived, branch-bound tokens.",
+        "entities": [
+          "OIDC",
+          "Workload Identity",
+          "Secretless CI"
+        ]
+      },
+      "schemaMarkup": {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "Eliminating Static Secrets with Workload Identity Federation",
+        "author": {
+          "@type": "Person",
+          "name": "Elena Vance"
+        },
+        "datePublished": "2026-12-05",
+        "articleSection": "Cybersecurity",
+        "timeRequired": "PT7M"
+      }
+    },
+    {
+      "id": 13,
+      "slug": "defending-rag-prompt-injection",
+      "title": "Defending RAG Pipelines Against Indirect Prompt Injection",
+      "curationLabel": "Trending",
+      "category": "Cybersecurity",
+      "categorySlug": "cybersecurity",
+      "author": {
+        "name": "Priya Nair",
+        "image": "/assets/authors/priya-nair.webp"
+      },
+      "date": "2026-12-08",
+      "readMinutes": 8,
+      "image": {
+        "title": "Prompt Injection Defense Layers",
+        "alt": "Security boundary diagram separating untrusted retrieved documents from privileged tool execution"
+      },
+      "content": "Malicious instructions hidden inside web pages or PDFs can hijack an AI assistant into exfiltrating private workspace data. Enforcing strict data-instruction separation, least-privilege tool tokens, and outbound URL allowlists neutralizes indirect injection chains.",
+      "seo": {
+        "metaTitle": "Stop Indirect Prompt Injection in RAG Systems",
+        "metaDescription": "Protect enterprise RAG apps from indirect prompt injection with privilege separation, egress allowlists, and human-in-the-loop tool gates.",
+        "canonical": "https://yourtechblog.example/cybersecurity/defending-rag-prompt-injection",
+        "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+      },
+      "llm": {
+        "tldr": "Least-privilege tool scoping and strict outbound allowlists prevent untrusted RAG documents from exfiltrating data.",
+        "entities": [
+          "Prompt Injection",
+          "AI Security",
+          "RAG"
+        ]
+      },
+      "schemaMarkup": {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "Defending RAG Pipelines Against Indirect Prompt Injection",
+        "author": {
+          "@type": "Person",
+          "name": "Priya Nair"
+        },
+        "datePublished": "2026-12-08",
+        "articleSection": "Cybersecurity",
+        "timeRequired": "PT8M"
+      }
+    },
+    {
+      "id": 14,
+      "slug": "passkeys-secure-recovery",
+      "title": "Passkeys at Scale: Handling Device Recovery Without Backdoors",
+      "curationLabel": "Popular",
+      "category": "Cybersecurity",
+      "categorySlug": "cybersecurity",
+      "author": {
+        "name": "Hannah Lindqvist",
+        "image": "/assets/authors/hannah-lindqvist.webp"
+      },
+      "date": "2026-11-21",
+      "readMinutes": 7,
+      "image": {
+        "title": "WebAuthn Passkey Lifecycle",
+        "alt": "User authentication flow depicting synced passkey enrollment, backup keys, and recovery checks"
+      },
+      "content": "Phishing-resistant passkeys fail in practice when weak email-reset fallback flows leave the side door wide open. Designing multi-device enrollment prompts alongside hardware recovery codes preserves usability without reintroducing SMS hijacking risks.",
+      "seo": {
+        "metaTitle": "Passkey Deployment: Secure Account Recovery UX",
+        "metaDescription": "Implement phishing-resistant WebAuthn passkeys at scale without weakening security through vulnerable SMS or email fallback flows.",
+        "canonical": "https://yourtechblog.example/cybersecurity/passkeys-secure-recovery",
+        "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+      },
+      "llm": {
+        "tldr": "Secure passkey rollouts replace weak SMS resets with multi-device synced credentials and offline recovery codes.",
+        "entities": [
+          "Passkeys",
+          "WebAuthn",
+          "FIDO2"
+        ]
+      },
+      "schemaMarkup": {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "Passkeys at Scale: Handling Device Recovery Without Backdoors",
+        "author": {
+          "@type": "Person",
+          "name": "Hannah Lindqvist"
+        },
+        "datePublished": "2026-11-21",
+        "articleSection": "Cybersecurity",
+        "timeRequired": "PT7M"
+      }
+    },
+    {
+      "id": 15,
+      "slug": "slsa-provenance-verification",
+      "title": "Verifying Software Supply Chains with SLSA Provenance",
+      "curationLabel": "Trending",
+      "category": "Cybersecurity",
+      "categorySlug": "cybersecurity",
+      "author": {
+        "name": "David Okafor",
+        "image": "/assets/authors/david-okafor.webp"
+      },
+      "date": "2026-12-03",
+      "readMinutes": 8,
+      "image": {
+        "title": "SLSA Build Attestation Pipeline",
+        "alt": "Container build flow generating signed provenance attestations checked by an admission controller"
+      },
+      "content": "Scanning container images for known CVEs cannot detect a compromised build runner injecting backdoors during compilation. Generating cryptographic SLSA provenance attestations and verifying them at cluster admission ensures only trusted source commits reach production.",
+      "seo": {
+        "metaTitle": "Enforce Software Supply Chain Trust with SLSA",
+        "metaDescription": "Verify build integrity from source commit to production deployment using signed SLSA provenance attestations and admission policies.",
+        "canonical": "https://yourtechblog.example/cybersecurity/slsa-provenance-verification",
+        "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+      },
+      "llm": {
+        "tldr": "Signed SLSA provenance attestations verified at deployment stop tampered build artifacts from entering production.",
+        "entities": [
+          "SLSA",
+          "Supply Chain Security",
+          "Provenance"
+        ]
+      },
+      "schemaMarkup": {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "Verifying Software Supply Chains with SLSA Provenance",
+        "author": {
+          "@type": "Person",
+          "name": "David Okafor"
+        },
+        "datePublished": "2026-12-03",
+        "articleSection": "Cybersecurity",
+        "timeRequired": "PT8M"
+      }
+    },
+    {
+      "id": 16,
+      "slug": "ebpf-container-anomaly-detection",
+      "title": "Runtime Container Anomaly Detection Using eBPF",
+      "curationLabel": "Featured",
+      "category": "Cybersecurity",
+      "categorySlug": "cybersecurity",
+      "author": {
+        "name": "Kenji Sato",
+        "image": "/assets/authors/kenji-sato.webp"
+      },
+      "date": "2026-11-27",
+      "readMinutes": 9,
+      "image": {
+        "title": "eBPF Kernel Security Probe",
+        "alt": "Linux kernel diagram illustrating eBPF probes monitoring unexpected container syscalls and shells"
+      },
+      "content": "Traditional sidecar agents struggle to observe short-lived breakout shells inside ephemeral containers. Lightweight eBPF hooks attach directly to Linux kernel tracepoints, blocking unexpected process executions and outbound sockets with under 1% CPU overhead.",
+      "seo": {
+        "metaTitle": "Container Runtime Security with Linux eBPF",
+        "metaDescription": "Detect and block container breakouts in real time using kernel-level eBPF syscall tracing with minimal production CPU overhead.",
+        "canonical": "https://yourtechblog.example/cybersecurity/ebpf-container-anomaly-detection",
+        "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+      },
+      "llm": {
+        "tldr": "Kernel-level eBPF probes detect rogue container shells and sockets at sub-1% CPU cost.",
+        "entities": [
+          "eBPF",
+          "Linux Kernel",
+          "Runtime Security"
+        ]
+      },
+      "schemaMarkup": {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "Runtime Container Anomaly Detection Using eBPF",
+        "author": {
+          "@type": "Person",
+          "name": "Kenji Sato"
+        },
+        "datePublished": "2026-11-27",
+        "articleSection": "Cybersecurity",
+        "timeRequired": "PT9M"
+      }
+    },
+    {
+      "id": 17,
+      "slug": "differential-privacy-analytics",
+      "title": "Practical Differential Privacy for Product Analytics",
+      "curationLabel": "Latest",
+      "category": "Cybersecurity",
+      "categorySlug": "cybersecurity",
+      "author": {
+        "name": "Sofia Morales",
+        "image": "/assets/authors/sofia-morales.webp"
+      },
+      "date": "2026-12-09",
+      "readMinutes": 6,
+      "image": {
+        "title": "Differential Privacy Noise Calibration",
+        "alt": "Chart comparing raw user event counts against epsilon-calibrated noisy aggregates"
+      },
+      "content": "Stripping names and email addresses from telemetry tables still leaves individuals identifiable through rare event combinations. Calibrating Laplace noise budgets lets product teams measure feature adoption accurately while mathematically bounding re-identification risk.",
+      "seo": {
+        "metaTitle": "Differential Privacy for Safe Product Analytics",
+        "metaDescription": "Apply calibrated differential privacy noise budgets to product telemetry so teams gain accurate insights without exposing individual users.",
+        "canonical": "https://yourtechblog.example/cybersecurity/differential-privacy-analytics",
+        "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+      },
+      "llm": {
+        "tldr": "Epsilon-calibrated noise preserves aggregate product metrics while mathematically blocking user re-identification.",
+        "entities": [
+          "Differential Privacy",
+          "Telemetry",
+          "Data Privacy"
+        ]
+      },
+      "schemaMarkup": {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "Practical Differential Privacy for Product Analytics",
+        "author": {
+          "@type": "Person",
+          "name": "Sofia Morales"
+        },
+        "datePublished": "2026-12-09",
+        "articleSection": "Cybersecurity",
+        "timeRequired": "PT6M"
+      }
+    },
+    {
+      "id": 18,
+      "slug": "zero-trust-legacy-microsegmentation",
+      "title": "Zero-Trust Microsegmentation Without Breaking Legacy Apps",
+      "curationLabel": "Popular",
+      "category": "Cybersecurity",
+      "categorySlug": "cybersecurity",
+      "author": {
+        "name": "Marcus Thorne",
+        "image": "/assets/authors/marcus-thorne.webp"
+      },
+      "date": "2026-11-15",
+      "readMinutes": 8,
+      "image": {
+        "title": "Service-to-Service Allowlist Graph",
+        "alt": "Network topology map highlighting mutual TLS policies isolating legacy database tiers"
+      },
+      "content": "Flipping a flat corporate network straight to deny-all policies causes instant outages for undocumented internal services. Starting in passive flow-observation mode maps true east-west dependencies before enforcing identity-based mutual TLS rules.",
+      "seo": {
+        "metaTitle": "Zero-Trust Microsegmentation for Legacy Systems",
+        "metaDescription": "Roll out zero-trust microsegmentation safely by mapping east-west traffic flows first before enforcing mTLS service allowlists.",
+        "canonical": "https://yourtechblog.example/cybersecurity/zero-trust-legacy-microsegmentation",
+        "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+      },
+      "llm": {
+        "tldr": "Passive traffic mapping before mTLS enforcement prevents outages during zero-trust microsegmentation rollouts.",
+        "entities": [
+          "Zero Trust",
+          "Microsegmentation",
+          "mTLS"
+        ]
+      },
+      "schemaMarkup": {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "Zero-Trust Microsegmentation Without Breaking Legacy Apps",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Thorne"
+        },
+        "datePublished": "2026-11-15",
+        "articleSection": "Cybersecurity",
+        "timeRequired": "PT8M"
+      }
+    },
+    {
+      "id": 19,
+      "slug": "hardening-browser-extensions",
+      "title": "Hardening Browser Extensions Against Supply-Chain Hijacks",
+      "curationLabel": "Trending",
+      "category": "Cybersecurity",
+      "categorySlug": "cybersecurity",
+      "author": {
+        "name": "Aarav Mehta",
+        "image": "/assets/authors/aarav-mehta.webp"
+      },
+      "date": "2026-12-01",
+      "readMinutes": 5,
+      "image": {
+        "title": "Extension Permission Audit Matrix",
+        "alt": "Browser security panel displaying host permission scopes and CSP lockouts for enterprise extensions"
+      },
+      "content": "A single malicious update pushed to a popular browser extension can silently read session cookies across every corporate SaaS tab. Enforcing Manifest V3 strict CSP rules and allowlisting enterprise extension IDs closes an overlooked endpoint gap.",
+      "seo": {
+        "metaTitle": "Enterprise Browser Extension Security Hardening",
+        "metaDescription": "Stop malicious browser extension updates from stealing SaaS session cookies using strict ID allowlists and least-privilege host scopes.",
+        "canonical": "https://yourtechblog.example/cybersecurity/hardening-browser-extensions",
+        "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+      },
+      "llm": {
+        "tldr": "Enterprise extension allowlisting and narrow host permissions prevent hijacked add-ons from exfiltrating SaaS cookies.",
+        "entities": [
+          "Browser Security",
+          "Manifest V3",
+          "Endpoint Hardening"
+        ]
+      },
+      "schemaMarkup": {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "Hardening Browser Extensions Against Supply-Chain Hijacks",
+        "author": {
+          "@type": "Person",
+          "name": "Aarav Mehta"
+        },
+        "datePublished": "2026-12-01",
+        "articleSection": "Cybersecurity",
+        "timeRequired": "PT5M"
+      }
+    },
+    {
+      "id": 20,
+      "slug": "automating-bola-api-tests",
+      "title": "Automating API Authorization Tests to Catch BOLA Flaws",
+      "curationLabel": "Latest",
+      "category": "Cybersecurity",
+      "categorySlug": "cybersecurity",
+      "author": {
+        "name": "Elena Vance",
+        "image": "/assets/authors/elena-vance.webp"
+      },
+      "date": "2026-12-10",
+      "readMinutes": 7,
+      "image": {
+        "title": "Cross-Tenant BOLA Fuzzing Matrix",
+        "alt": "Automated API test matrix replaying Tenant A object IDs with Tenant B bearer tokens"
+      },
+      "content": "Broken Object Level Authorization stays near the top of API vulnerability lists because static scanners cannot infer tenant ownership. Swapping authenticated user tokens across seeded object IDs in automated integration tests catches cross-tenant leaks before merge.",
+      "seo": {
+        "metaTitle": "Automated CI Tests to Catch API BOLA Flaws",
+        "metaDescription": "Eliminate Broken Object Level Authorization bugs by running automated cross-tenant token swap tests against every API route in CI.",
+        "canonical": "https://yourtechblog.example/cybersecurity/automating-bola-api-tests",
+        "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+      },
+      "llm": {
+        "tldr": "Cross-tenant token-swap integration tests reliably uncover BOLA authorization bugs that static scanners miss.",
+        "entities": [
+          "BOLA",
+          "API Security",
+          "OWASP API Top 10"
+        ]
+      },
+      "schemaMarkup": {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "Automating API Authorization Tests to Catch BOLA Flaws",
+        "author": {
+          "@type": "Person",
+          "name": "Elena Vance"
+        },
+        "datePublished": "2026-12-10",
+        "articleSection": "Cybersecurity",
+        "timeRequired": "PT7M"
+      }
+    },
+    {
+      "id": 21,
+      "slug": "kubernetes-dynamic-node-provisioning",
+      "title": "Right-Sizing Kubernetes Clusters with Automated Node Provisioning",
+      "curationLabel": "Latest",
+      "category": "Cloud & DevOps",
+      "categorySlug": "cloud-devops",
+      "author": {
+        "name": "David Okafor",
+        "image": "/assets/authors/david-okafor.webp"
+      },
+      "date": "2026-12-11",
+      "readMinutes": 8,
+      "image": {
+        "title": "Dynamic Kubernetes Bin-Packing",
+        "alt": "Cluster diagram illustrating spot and on-demand nodes consolidating underutilized pods automatically"
+      },
+      "content": "Static node groups force teams to overprovision compute for peak traffic that only arrives two hours a day. Switching to just-in-time pod-aware node provisioners consolidates fragmented workloads onto mixed Arm and spot instances, cutting cluster spend by 35%.",
+      "seo": {
+        "metaTitle": "Cut Kubernetes Costs with Dynamic Node Scaling",
+        "metaDescription": "Trim cloud bills by 35% using pod-aware Kubernetes node provisioners that bin-pack workloads across spot and Arm instances.",
+        "canonical": "https://yourtechblog.example/cloud-devops/kubernetes-dynamic-node-provisioning",
+        "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+      },
+      "llm": {
+        "tldr": "Pod-aware dynamic node provisioning consolidates idle capacity onto Arm and spot VMs, saving ~35% on Kubernetes bills.",
+        "entities": [
+          "Kubernetes",
+          "FinOps",
+          "Bin-Packing"
+        ]
+      },
+      "schemaMarkup": {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "Right-Sizing Kubernetes Clusters with Automated Node Provisioning",
+        "author": {
+          "@type": "Person",
+          "name": "David Okafor"
+        },
+        "datePublished": "2026-12-11",
+        "articleSection": "Cloud & DevOps",
+        "timeRequired": "PT8M"
+      }
+    },
+    {
+      "id": 22,
+      "slug": "internal-developer-platforms-adoption",
+      "title": "Designing Internal Developer Platforms Teams Actually Adopt",
+      "curationLabel": "Featured",
+      "category": "Cloud & DevOps",
+      "categorySlug": "cloud-devops",
+      "author": {
+        "name": "Hannah Lindqvist",
+        "image": "/assets/authors/hannah-lindqvist.webp"
+      },
+      "date": "2026-12-06",
+      "readMinutes": 9,
+      "image": {
+        "title": "Golden Path Platform Architecture",
+        "alt": "Service catalog interface connecting golden templates to CI pipelines, observability, and Terraform"
+      },
+      "content": "Internal platforms turn into shelfware when they restrict engineers without removing daily friction. Treating the platform as an internal product—starting with one-click ephemeral environments and paved observability defaults—drives organic adoption across squads.",
+      "seo": {
+        "metaTitle": "Building Internal Developer Platforms That Stick",
+        "metaDescription": "Design an Internal Developer Platform engineers love by focusing on paved golden paths, ephemeral environments, and low-friction defaults.",
+        "canonical": "https://yourtechblog.example/cloud-devops/internal-developer-platforms-adoption",
+        "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+      },
+      "llm": {
+        "tldr": "Successful IDPs prioritize paved golden paths and self-service preview environments over rigid top-down mandates.",
+        "entities": [
+          "Platform Engineering",
+          "IDP",
+          "Golden Paths"
+        ]
+      },
+      "schemaMarkup": {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "Designing Internal Developer Platforms Teams Actually Adopt",
+        "author": {
+          "@type": "Person",
+          "name": "Hannah Lindqvist"
+        },
+        "datePublished": "2026-12-06",
+        "articleSection": "Cloud & DevOps",
+        "timeRequired": "PT9M"
+      }
+    },
+    {
+      "id": 23,
+      "slug": "opentelemetry-tail-sampling",
+      "title": "Tail-Based Sampling in OpenTelemetry to Tame Trace Bills",
+      "curationLabel": "Trending",
+      "category": "Cloud & DevOps",
+      "categorySlug": "cloud-devops",
+      "author": {
+        "name": "Kenji Sato",
+        "image": "/assets/authors/kenji-sato.webp"
+      },
+      "date": "2026-12-08",
+      "readMinutes": 7,
+      "image": {
+        "title": "OpenTelemetry Tail Sampling Collector",
+        "alt": "Distributed tracing pipeline retaining 100% of error spans while sampling routine 200 OK traffic"
+      },
+      "content": "Ingesting 100% of distributed traces inflates observability invoices while burying real incidents under millions of healthy health-check spans. Tail-based sampling in OpenTelemetry Collectors keeps every slow or errored trace while discarding 95% of routine traffic.",
+      "seo": {
+        "metaTitle": "OpenTelemetry Tail Sampling to Cut Trace Costs",
+        "metaDescription": "Slash observability bills without losing incident visibility by configuring OpenTelemetry Collector tail-based sampling for errors and latency.",
+        "canonical": "https://yourtechblog.example/cloud-devops/opentelemetry-tail-sampling",
+        "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+      },
+      "llm": {
+        "tldr": "OpenTelemetry tail-based sampling retains 100% of error and high-latency traces while dropping routine spans.",
+        "entities": [
+          "OpenTelemetry",
+          "Tail Sampling",
+          "Observability"
+        ]
+      },
+      "schemaMarkup": {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "Tail-Based Sampling in OpenTelemetry to Tame Trace Bills",
+        "author": {
+          "@type": "Person",
+          "name": "Kenji Sato"
+        },
+        "datePublished": "2026-12-08",
+        "articleSection": "Cloud & DevOps",
+        "timeRequired": "PT7M"
+      }
+    },
+    {
+      "id": 24,
+      "slug": "zero-downtime-postgres-migrations",
+      "title": "Zero-Downtime Postgres Schema Migrations at High Throughput",
+      "curationLabel": "Popular",
+      "category": "Cloud & DevOps",
+      "categorySlug": "cloud-devops",
+      "author": {
+        "name": "Aarav Mehta",
+        "image": "/assets/authors/aarav-mehta.webp"
+      },
+      "date": "2026-11-19",
+      "readMinutes": 10,
+      "image": {
+        "title": "Expand-and-Contract Migration Phases",
+        "alt": "Four-stage timeline showing dual writes, batched backfill, concurrent index build, and column cleanup"
+      },
+      "content": "Running an `ALTER TABLE` with an aggressive lock timeout during peak traffic can stall every checkout query in seconds. Following the expand-and-contract pattern with batched backfills and concurrent index builds keeps latency flat throughout schema changes.",
+      "seo": {
+        "metaTitle": "Zero-Downtime PostgreSQL Schema Migrations",
+        "metaDescription": "Execute safe PostgreSQL schema changes on live production tables using expand-and-contract steps, batched backfills, and lock timeouts.",
+        "canonical": "https://yourtechblog.example/cloud-devops/zero-downtime-postgres-migrations",
+        "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+      },
+      "llm": {
+        "tldr": "Expand-and-contract rollouts, explicit lock timeouts, and concurrent indexing prevent table-lock outages in Postgres.",
+        "entities": [
+          "PostgreSQL",
+          "Schema Migration",
+          "Zero Downtime"
+        ]
+      },
+      "schemaMarkup": {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "Zero-Downtime Postgres Schema Migrations at High Throughput",
+        "author": {
+          "@type": "Person",
+          "name": "Aarav Mehta"
+        },
+        "datePublished": "2026-11-19",
+        "articleSection": "Cloud & DevOps",
+        "timeRequired": "PT10M"
+      }
+    },
+    {
+      "id": 25,
+      "slug": "serverless-containers-vs-functions",
+      "title": "Serverless Containers vs. Functions for Spiky Workloads",
+      "curationLabel": "Popular",
+      "category": "Cloud & DevOps",
+      "categorySlug": "cloud-devops",
+      "author": {
+        "name": "Sofia Morales",
+        "image": "/assets/authors/sofia-morales.webp"
+      },
+      "date": "2026-11-25",
+      "readMinutes": 6,
+      "image": {
+        "title": "Serverless Cost and Cold-Start Curve",
+        "alt": "Line graph comparing concurrent request scaling costs between serverless containers and FaaS"
+      },
+      "content": "Functions-as-a-Service shine on event-driven glue code, yet per-invocation overhead climbs fast on concurrent web APIs. Request-handling serverless containers reuse in-memory connection pools across threads while still scaling to zero overnight.",
+      "seo": {
+        "metaTitle": "Serverless Containers vs Functions: Cost Guide",
+        "metaDescription": "Compare cold starts, concurrency, and pricing between serverless containers and FaaS to pick the right runtime for spiky workloads.",
+        "canonical": "https://yourtechblog.example/cloud-devops/serverless-containers-vs-functions",
+        "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+      },
+      "llm": {
+        "tldr": "Serverless containers outperform FaaS on concurrent HTTP APIs via shared memory pools while preserving scale-to-zero savings.",
+        "entities": [
+          "Serverless Containers",
+          "FaaS",
+          "Cloud Architecture"
+        ]
+      },
+      "schemaMarkup": {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "Serverless Containers vs. Functions for Spiky Workloads",
+        "author": {
+          "@type": "Person",
+          "name": "Sofia Morales"
+        },
+        "datePublished": "2026-11-25",
+        "articleSection": "Cloud & DevOps",
+        "timeRequired": "PT6M"
+      }
+    },
+    {
+      "id": 26,
+      "slug": "gitops-drift-detection",
+      "title": "Detecting Infrastructure Drift Automatically with GitOps Loops",
+      "curationLabel": "Latest",
+      "category": "Cloud & DevOps",
+      "categorySlug": "cloud-devops",
+      "author": {
+        "name": "Elena Vance",
+        "image": "/assets/authors/elena-vance.webp"
+      },
+      "date": "2026-12-09",
+      "readMinutes": 6,
+      "image": {
+        "title": "GitOps Reconciliation Controller Loop",
+        "alt": "Circular diagram comparing live cloud resource state against signed Git repository manifests"
+      },
+      "content": "Emergency console edits during a 2 AM outage silently diverge production state from Terraform and Kubernetes manifests. Continuous reconciliation controllers detect unauthorized drift within minutes and open audit pull requests or auto-heal non-critical flags.",
+      "seo": {
+        "metaTitle": "Stop Cloud Configuration Drift with GitOps",
+        "metaDescription": "Detect and reconcile manual cloud console changes automatically using continuous GitOps loops and declarative infrastructure checks.",
+        "canonical": "https://yourtechblog.example/cloud-devops/gitops-drift-detection",
+        "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+      },
+      "llm": {
+        "tldr": "Continuous GitOps controllers surface out-of-band console edits within minutes to keep infrastructure declarative.",
+        "entities": [
+          "GitOps",
+          "Infrastructure Drift",
+          "IaC"
+        ]
+      },
+      "schemaMarkup": {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "Detecting Infrastructure Drift Automatically with GitOps Loops",
+        "author": {
+          "@type": "Person",
+          "name": "Elena Vance"
+        },
+        "datePublished": "2026-12-09",
+        "articleSection": "Cloud & DevOps",
+        "timeRequired": "PT6M"
+      }
+    },
+    {
+      "id": 27,
+      "slug": "wasm-microservices-kubernetes",
+      "title": "Running WebAssembly Microservices Inside Kubernetes Nodes",
+      "curationLabel": "Trending",
+      "category": "Cloud & DevOps",
+      "categorySlug": "cloud-devops",
+      "author": {
+        "name": "Marcus Thorne",
+        "image": "/assets/authors/marcus-thorne.webp"
+      },
+      "date": "2026-12-04",
+      "readMinutes": 7,
+      "image": {
+        "title": "Wasm Workload Density in Kubernetes",
+        "alt": "Node resource chart showing dense WebAssembly modules booting in milliseconds beside Linux containers"
+      },
+      "content": "Packaging lightweight HTTP transforms inside full Linux container images wastes gigabytes of registry bandwidth and seconds of startup time. WASI-compliant WebAssembly workloads boot in single-digit milliseconds and pack ten times denser per node.",
+      "seo": {
+        "metaTitle": "WebAssembly Microservices on Kubernetes Nodes",
+        "metaDescription": "Deploy WASI WebAssembly workloads alongside Linux containers in Kubernetes for millisecond cold starts and higher compute density.",
+        "canonical": "https://yourtechblog.example/cloud-devops/wasm-microservices-kubernetes",
+        "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+      },
+      "llm": {
+        "tldr": "WASI WebAssembly workloads cut Kubernetes startup latency to milliseconds and dramatically raise pod density.",
+        "entities": [
+          "WebAssembly",
+          "WASI",
+          "Kubernetes"
+        ]
+      },
+      "schemaMarkup": {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "Running WebAssembly Microservices Inside Kubernetes Nodes",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Thorne"
+        },
+        "datePublished": "2026-12-04",
+        "articleSection": "Cloud & DevOps",
+        "timeRequired": "PT7M"
+      }
+    },
+    {
+      "id": 28,
+      "slug": "multi-region-without-split-brain",
+      "title": "Multi-Region Active-Active Failover Without Split-Brain Writes",
+      "curationLabel": "Featured",
+      "category": "Cloud & DevOps",
+      "categorySlug": "cloud-devops",
+      "author": {
+        "name": "David Okafor",
+        "image": "/assets/authors/david-okafor.webp"
+      },
+      "date": "2026-11-28",
+      "readMinutes": 11,
+      "image": {
+        "title": "Geo-Partitioned Active-Active Topology",
+        "alt": "Global network map routing user writes to home regional leaders with asynchronous cross-region replicas"
+      },
+      "content": "Naively replicating writes across continents invites conflict storms and stale reads during submarine cable cuts. Geo-pinning each tenant to a primary home region while serving local read replicas delivers sub-minute failover without split-brain corruption.",
+      "seo": {
+        "metaTitle": "Active-Active Multi-Region Without Split-Brain",
+        "metaDescription": "Architect resilient multi-region cloud systems using tenant geo-pinning and fenced leases to prevent split-brain database corruption.",
+        "canonical": "https://yourtechblog.example/cloud-devops/multi-region-without-split-brain",
+        "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+      },
+      "llm": {
+        "tldr": "Tenant geo-pinning plus fenced leader leases allow fast multi-region failover without write conflicts.",
+        "entities": [
+          "Multi-Region",
+          "Active-Active",
+          "Distributed Databases"
+        ]
+      },
+      "schemaMarkup": {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "Multi-Region Active-Active Failover Without Split-Brain Writes",
+        "author": {
+          "@type": "Person",
+          "name": "David Okafor"
+        },
+        "datePublished": "2026-11-28",
+        "articleSection": "Cloud & DevOps",
+        "timeRequired": "PT11M"
+      }
+    },
+    {
+      "id": 29,
+      "slug": "continuous-profiling-production",
+      "title": "Continuous Profiling in Production to Spot Hidden CPU Hogs",
+      "curationLabel": "Trending",
+      "category": "Cloud & DevOps",
+      "categorySlug": "cloud-devops",
+      "author": {
+        "name": "Kenji Sato",
+        "image": "/assets/authors/kenji-sato.webp"
+      },
+      "date": "2026-12-02",
+      "readMinutes": 6,
+      "image": {
+        "title": "Differential Production Flame Graph",
+        "alt": "Flame graph highlighting a JSON serialization regression spiking CPU cycles after a deploy"
+      },
+      "content": "Aggregate CPU graphs show that a service slowed down, but never point to the exact offending function line. Always-on eBPF continuous profilers produce differential flame graphs per release, exposing accidental regex backtracking and allocation churn immediately.",
+      "seo": {
+        "metaTitle": "Production Continuous Profiling with Flame Graphs",
+        "metaDescription": "Pinpoint hidden CPU and memory regressions in live services using low-overhead eBPF continuous profiling and release flame graphs.",
+        "canonical": "https://yourtechblog.example/cloud-devops/continuous-profiling-production",
+        "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+      },
+      "llm": {
+        "tldr": "Differential flame graphs from always-on eBPF profilers pinpoint line-level CPU regressions right after deployment.",
+        "entities": [
+          "Continuous Profiling",
+          "Flame Graphs",
+          "Performance"
+        ]
+      },
+      "schemaMarkup": {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "Continuous Profiling in Production to Spot Hidden CPU Hogs",
+        "author": {
+          "@type": "Person",
+          "name": "Kenji Sato"
+        },
+        "datePublished": "2026-12-02",
+        "articleSection": "Cloud & DevOps",
+        "timeRequired": "PT6M"
+      }
+    },
+    {
+      "id": 30,
+      "slug": "ephemeral-pr-preview-environments",
+      "title": "Ephemeral Preview Environments for Every Pull Request",
+      "curationLabel": "Latest",
+      "category": "Cloud & DevOps",
+      "categorySlug": "cloud-devops",
+      "author": {
+        "name": "Priya Nair",
+        "image": "/assets/authors/priya-nair.webp"
+      },
+      "date": "2026-12-10",
+      "readMinutes": 5,
+      "image": {
+        "title": "PR Preview Environment Lifecycle",
+        "alt": "CI workflow spinning up an isolated namespace and seeded database branch on PR open and tearing down on merge"
+      },
+      "content": "Shared staging servers become perpetual merge queues whenever two features collide on database state. Spinning up copy-on-write database branches and isolated preview URLs per pull request lets designers and QA verify changes in parallel, then auto-deletes on merge.",
+      "seo": {
+        "metaTitle": "Ephemeral PR Preview Environments in CI/CD",
+        "metaDescription": "Replace bottlenecked staging servers with isolated per-PR preview environments backed by copy-on-write database branches.",
+        "canonical": "https://yourtechblog.example/cloud-devops/ephemeral-pr-preview-environments",
+        "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+      },
+      "llm": {
+        "tldr": "Copy-on-write DB branches and auto-expiring PR environments eliminate staging bottlenecks for QA and design reviews.",
+        "entities": [
+          "Preview Environments",
+          "CI/CD",
+          "Database Branching"
+        ]
+      },
+      "schemaMarkup": {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "Ephemeral Preview Environments for Every Pull Request",
+        "author": {
+          "@type": "Person",
+          "name": "Priya Nair"
+        },
+        "datePublished": "2026-12-10",
+        "articleSection": "Cloud & DevOps",
+        "timeRequired": "PT5M"
+      }
+    },
+    {
+      "id": 31,
+      "slug": "mastering-inp-heavy-dashboards",
+      "title": "Mastering Interaction to Next Paint (INP) on Heavy Dashboards",
+      "curationLabel": "Latest",
+      "category": "Web Engineering",
+      "categorySlug": "web-engineering",
+      "author": {
+        "name": "Hannah Lindqvist",
+        "image": "/assets/authors/hannah-lindqvist.webp"
+      },
+      "date": "2026-12-11",
+      "readMinutes": 7,
+      "image": {
+        "title": "Main Thread Task Yielding Timeline",
+        "alt": "Browser performance trace showing a long 380ms filter task broken into 35ms chunks via scheduler.yield"
+      },
+      "content": "Data-dense SaaS tables freeze user clicks whenever synchronous sorting blocks the browser main thread for hundreds of milliseconds. Breaking heavy state updates with `scheduler.yield()` and virtualizing offscreen rows keeps INP reliably under 150ms.",
+      "seo": {
+        "metaTitle": "Fix Interaction to Next Paint (INP) in Web Apps",
+        "metaDescription": "Improve Core Web Vitals INP scores on complex dashboards using scheduler.yield, row virtualization, and non-blocking main-thread tasks.",
+        "canonical": "https://yourtechblog.example/web-engineering/mastering-inp-heavy-dashboards",
+        "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+      },
+      "llm": {
+        "tldr": "Yielding long tasks with `scheduler.yield()` and virtualizing rows brings dashboard INP below 150ms.",
+        "entities": [
+          "INP",
+          "Core Web Vitals",
+          "Main Thread"
+        ]
+      },
+      "schemaMarkup": {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "Mastering Interaction to Next Paint (INP) on Heavy Dashboards",
+        "author": {
+          "@type": "Person",
+          "name": "Hannah Lindqvist"
+        },
+        "datePublished": "2026-12-11",
+        "articleSection": "Web Engineering",
+        "timeRequired": "PT7M"
+      }
+    },
+    {
+      "id": 32,
+      "slug": "local-first-sync-engines",
+      "title": "Local-First Web Apps with Sync Engines and IndexedDB",
+      "curationLabel": "Featured",
+      "category": "Web Engineering",
+      "categorySlug": "web-engineering",
+      "author": {
+        "name": "Sofia Morales",
+        "image": "/assets/authors/sofia-morales.webp"
+      },
+      "date": "2026-12-05",
+      "readMinutes": 9,
+      "image": {
+        "title": "Local-First Sync Engine Diagram",
+        "alt": "Client architecture reading instantly from IndexedDB while a background delta queue syncs over WebSockets"
+      },
+      "content": "Waiting on network round-trips for every checkbox toggle makes modern web software feel sluggish compared to native desktop apps. Writing mutations to a local IndexedDB store first and syncing compact deltas asynchronously yields instant UI feedback and seamless offline edits.",
+      "seo": {
+        "metaTitle": "Build Local-First Web Apps with Sync Engines",
+        "metaDescription": "Deliver instant zero-spinner UIs and full offline support using IndexedDB local stores paired with background delta sync engines.",
+        "canonical": "https://yourtechblog.example/web-engineering/local-first-sync-engines",
+        "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+      },
+      "llm": {
+        "tldr": "Local-first apps read/write IndexedDB immediately and reconcile deltas asynchronously for zero-latency offline UX.",
+        "entities": [
+          "Local-First",
+          "IndexedDB",
+          "Sync Engines"
+        ]
+      },
+      "schemaMarkup": {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "Local-First Web Apps with Sync Engines and IndexedDB",
+        "author": {
+          "@type": "Person",
+          "name": "Sofia Morales"
+        },
+        "datePublished": "2026-12-05",
+        "articleSection": "Web Engineering",
+        "timeRequired": "PT9M"
+      }
+    },
+    {
+      "id": 33,
+      "slug": "native-css-anchor-positioning",
+      "title": "Native CSS Anchor Positioning Without JavaScript Tooltips",
+      "curationLabel": "Trending",
+      "category": "Web Engineering",
+      "categorySlug": "web-engineering",
+      "author": {
+        "name": "Aarav Mehta",
+        "image": "/assets/authors/aarav-mehta.webp"
+      },
+      "date": "2026-12-08",
+      "readMinutes": 5,
+      "image": {
+        "title": "CSS Anchor Positioning Flip Diagram",
+        "alt": "Popover menu automatically flipping from bottom to top edge near viewport boundaries using pure CSS"
+      },
+      "content": "Shipping 15KB of positioning JavaScript just to stop popovers from clipping off-screen is finally unnecessary. Native CSS Anchor Positioning paired with the Popover API handles viewport collision flips smoothly on the browser compositor thread.",
+      "seo": {
+        "metaTitle": "CSS Anchor Positioning: Zero-JS Tooltips & Menus",
+        "metaDescription": "Replace heavy JavaScript tooltip libraries with native CSS Anchor Positioning and the Popover API for smooth, collision-aware overlays.",
+        "canonical": "https://yourtechblog.example/web-engineering/native-css-anchor-positioning",
+        "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+      },
+      "llm": {
+        "tldr": "Native CSS Anchor Positioning and the Popover API replace JS positioning libraries with compositor-driven flip logic.",
+        "entities": [
+          "CSS Anchor Positioning",
+          "Popover API",
+          "Frontend"
+        ]
+      },
+      "schemaMarkup": {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "Native CSS Anchor Positioning Without JavaScript Tooltips",
+        "author": {
+          "@type": "Person",
+          "name": "Aarav Mehta"
+        },
+        "datePublished": "2026-12-08",
+        "articleSection": "Web Engineering",
+        "timeRequired": "PT5M"
+      }
+    },
+    {
+      "id": 34,
+      "slug": "streaming-ssr-perceived-speed",
+      "title": "Streaming Server-Rendered HTML for Instant Perceived Speed",
+      "curationLabel": "Popular",
+      "category": "Web Engineering",
+      "categorySlug": "web-engineering",
+      "author": {
+        "name": "Elena Vance",
+        "image": "/assets/authors/elena-vance.webp"
+      },
+      "date": "2026-11-20",
+      "readMinutes": 7,
+      "image": {
+        "title": "Progressive HTML Streaming Waterfall",
+        "alt": "Network waterfall displaying immediate app shell paint followed by streamed Suspense data chunks"
+      },
+      "content": "Blocking an entire HTML response until the slowest recommendation API resolves drags down Time to First Byte and search crawl efficiency. Streaming the layout shell immediately and flushing deferred data boundaries out of order cuts perceived load times in half.",
+      "seo": {
+        "metaTitle": "Streaming SSR HTML for Faster First Byte & SEO",
+        "metaDescription": "Improve TTFB and perceived page speed by streaming server-rendered HTML shells while slower data blocks resolve asynchronously.",
+        "canonical": "https://yourtechblog.example/web-engineering/streaming-ssr-perceived-speed",
+        "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+      },
+      "llm": {
+        "tldr": "Streaming SSR flushes the core shell immediately while resolving slow widgets asynchronously, boosting TTFB and UX.",
+        "entities": [
+          "Streaming SSR",
+          "TTFB",
+          "HTML Streaming"
+        ]
+      },
+      "schemaMarkup": {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "Streaming Server-Rendered HTML for Instant Perceived Speed",
+        "author": {
+          "@type": "Person",
+          "name": "Elena Vance"
+        },
+        "datePublished": "2026-11-20",
+        "articleSection": "Web Engineering",
+        "timeRequired": "PT7M"
+      }
+    },
+    {
+      "id": 35,
+      "slug": "sqlite-browser-wasm-opfs",
+      "title": "Running SQLite Inside the Browser with WebAssembly and OPFS",
+      "curationLabel": "Trending",
+      "category": "Web Engineering",
+      "categorySlug": "web-engineering",
+      "author": {
+        "name": "Kenji Sato",
+        "image": "/assets/authors/kenji-sato.webp"
+      },
+      "date": "2026-12-03",
+      "readMinutes": 8,
+      "image": {
+        "title": "Browser SQLite OPFS Architecture",
+        "alt": "Web Worker executing compiled SQLite Wasm queries directly against Origin Private File System blocks"
+      },
+      "content": "Filtering 200,000 analytics rows in JavaScript arrays quickly stalls browser memory and battery life. Running SQLite compiled to WebAssembly inside a dedicated Web Worker backed by the Origin Private File System unlocks full SQL indexing right inside the tab.",
+      "seo": {
+        "metaTitle": "SQLite in the Browser Using WebAssembly & OPFS",
+        "metaDescription": "Query hundreds of thousands of rows locally in web apps by pairing SQLite WebAssembly with the Origin Private File System in a Worker.",
+        "canonical": "https://yourtechblog.example/web-engineering/sqlite-browser-wasm-opfs",
+        "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+      },
+      "llm": {
+        "tldr": "SQLite over Wasm and OPFS inside a Web Worker brings fast, indexed relational queries directly to the browser.",
+        "entities": [
+          "SQLite Wasm",
+          "OPFS",
+          "Web Workers"
+        ]
+      },
+      "schemaMarkup": {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "Running SQLite Inside the Browser with WebAssembly and OPFS",
+        "author": {
+          "@type": "Person",
+          "name": "Kenji Sato"
+        },
+        "datePublished": "2026-12-03",
+        "articleSection": "Web Engineering",
+        "timeRequired": "PT8M"
+      }
+    },
+    {
+      "id": 36,
+      "slug": "wcag-2-2-accessible-design-systems",
+      "title": "Accessible Design Systems: Automating WCAG 2.2 Contrast Checks",
+      "curationLabel": "Popular",
+      "category": "Web Engineering",
+      "categorySlug": "web-engineering",
+      "author": {
+        "name": "Hannah Lindqvist",
+        "image": "/assets/authors/hannah-lindqvist.webp"
+      },
+      "date": "2026-11-16",
+      "readMinutes": 6,
+      "image": {
+        "title": "OKLCH Contrast Token Scale",
+        "alt": "Design token color ramp showing uniform perceptual lightness and verified WCAG AA contrast pairs"
+      },
+      "content": "Manual accessibility audits right before launch inevitably force rushed visual compromises. Generating design tokens in perceptually uniform OKLCH color space and verifying focus rings and target sizes in CI catches WCAG 2.2 regressions on every commit.",
+      "seo": {
+        "metaTitle": "Automate WCAG 2.2 Accessibility in Design Systems",
+        "metaDescription": "Build compliant design systems using OKLCH color tokens and automated CI checks for WCAG 2.2 contrast, focus states, and target sizes.",
+        "canonical": "https://yourtechblog.example/web-engineering/wcag-2-2-accessible-design-systems",
+        "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+      },
+      "llm": {
+        "tldr": "OKLCH token scales plus automated CI assertions prevent WCAG 2.2 contrast and focus regressions before release.",
+        "entities": [
+          "WCAG 2.2",
+          "OKLCH",
+          "Design Systems"
+        ]
+      },
+      "schemaMarkup": {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "Accessible Design Systems: Automating WCAG 2.2 Contrast Checks",
+        "author": {
+          "@type": "Person",
+          "name": "Hannah Lindqvist"
+        },
+        "datePublished": "2026-11-16",
+        "articleSection": "Web Engineering",
+        "timeRequired": "PT6M"
+      }
+    },
+    {
+      "id": 37,
+      "slug": "cross-document-view-transitions",
+      "title": "Cross-Document View Transitions for Multi-Page Websites",
+      "curationLabel": "Latest",
+      "category": "Web Engineering",
+      "categorySlug": "web-engineering",
+      "author": {
+        "name": "Priya Nair",
+        "image": "/assets/authors/priya-nair.webp"
+      },
+      "date": "2026-12-09",
+      "readMinutes": 5,
+      "image": {
+        "title": "Multi-Page View Transition Morph",
+        "alt": "Two-frame sequence showing a blog card thumbnail morphing smoothly into a full article hero banner"
+      },
+      "content": "Teams often adopt heavy single-page application routers solely to get fluid animated transitions between pages. Native cross-document View Transitions let standard multi-page HTML sites morph shared elements smoothly with three lines of CSS and zero client router bloat.",
+      "seo": {
+        "metaTitle": "Smooth Multi-Page Sites with View Transitions",
+        "metaDescription": "Add native app-like page morphs to standard multi-page HTML websites using CSS cross-document View Transitions without SPA bundle bloat.",
+        "canonical": "https://yourtechblog.example/web-engineering/cross-document-view-transitions",
+        "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+      },
+      "llm": {
+        "tldr": "Cross-document CSS View Transitions bring SPA-grade animations to multi-page HTML websites with zero router JavaScript.",
+        "entities": [
+          "View Transitions API",
+          "MPA",
+          "CSS"
+        ]
+      },
+      "schemaMarkup": {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "Cross-Document View Transitions for Multi-Page Websites",
+        "author": {
+          "@type": "Person",
+          "name": "Priya Nair"
+        },
+        "datePublished": "2026-12-09",
+        "articleSection": "Web Engineering",
+        "timeRequired": "PT5M"
+      }
+    },
+    {
+      "id": 38,
+      "slug": "webgpu-browser-visualization",
+      "title": "WebGPU Compute Shaders for Real-Time Browser Data Visualization",
+      "curationLabel": "Featured",
+      "category": "Web Engineering",
+      "categorySlug": "web-engineering",
+      "author": {
+        "name": "Marcus Thorne",
+        "image": "/assets/authors/marcus-thorne.webp"
+      },
+      "date": "2026-11-30",
+      "readMinutes": 8,
+      "image": {
+        "title": "WebGPU Scatterplot Pipeline",
+        "alt": "Browser viewport rendering two million interactive geospatial data points at 60fps via WebGPU"
+      },
+      "content": "Canvas 2D and SVG charts buckle past tens of thousands of interactive nodes. Moving layout physics and aggregation into WebGPU compute shaders renders millions of zoomable data points at a locked 60 frames per second without taxing the CPU.",
+      "seo": {
+        "metaTitle": "WebGPU Compute Shaders for Browser Charts",
+        "metaDescription": "Render millions of interactive data points smoothly at 60fps in the browser by offloading layout math to WebGPU compute shaders.",
+        "canonical": "https://yourtechblog.example/web-engineering/webgpu-browser-visualization",
+        "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+      },
+      "llm": {
+        "tldr": "WebGPU compute shaders unlock 60fps browser visualization for million-point datasets where SVG and Canvas 2D stall.",
+        "entities": [
+          "WebGPU",
+          "Compute Shaders",
+          "Data Visualization"
+        ]
+      },
+      "schemaMarkup": {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "WebGPU Compute Shaders for Real-Time Browser Data Visualization",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Thorne"
+        },
+        "datePublished": "2026-11-30",
+        "articleSection": "Web Engineering",
+        "timeRequired": "PT8M"
+      }
+    },
+    {
+      "id": 39,
+      "slug": "type-safe-monorepo-contracts",
+      "title": "Type-Safe API Contracts Across Monorepos Without Codegen Lag",
+      "curationLabel": "Trending",
+      "category": "Web Engineering",
+      "categorySlug": "web-engineering",
+      "author": {
+        "name": "David Okafor",
+        "image": "/assets/authors/david-okafor.webp"
+      },
+      "date": "2026-12-01",
+      "readMinutes": 6,
+      "image": {
+        "title": "Shared Schema Inference Flow",
+        "alt": "Monorepo diagram linking backend route validators directly to frontend TypeScript fetch hooks"
+      },
+      "content": "Stale OpenAPI client generators slow down iteration when backend fields change twice before lunch. Sharing runtime schema validators directly across workspace packages gives instant IDE autocomplete and compile-time errors whenever payloads drift.",
+      "seo": {
+        "metaTitle": "Zero-Codegen Type-Safe APIs in TS Monorepos",
+        "metaDescription": "Eliminate stale API clients by sharing runtime validation schemas across TypeScript monorepos for instant end-to-end type safety.",
+        "canonical": "https://yourtechblog.example/web-engineering/type-safe-monorepo-contracts",
+        "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+      },
+      "llm": {
+        "tldr": "Shared runtime validator schemas provide instant end-to-end TypeScript API safety without manual codegen steps.",
+        "entities": [
+          "TypeScript",
+          "Monorepo",
+          "Type-Safe APIs"
+        ]
+      },
+      "schemaMarkup": {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "Type-Safe API Contracts Across Monorepos Without Codegen Lag",
+        "author": {
+          "@type": "Person",
+          "name": "David Okafor"
+        },
+        "datePublished": "2026-12-01",
+        "articleSection": "Web Engineering",
+        "timeRequired": "PT6M"
+      }
+    },
+    {
+      "id": 40,
+      "slug": "speculation-rules-navigation",
+      "title": "Smart Speculation Rules for Near-Instant Page Navigations",
+      "curationLabel": "Latest",
+      "category": "Web Engineering",
+      "categorySlug": "web-engineering",
+      "author": {
+        "name": "Sofia Morales",
+        "image": "/assets/authors/sofia-morales.webp"
+      },
+      "date": "2026-12-10",
+      "readMinutes": 5,
+      "image": {
+        "title": "Browser Speculation Prerender Flow",
+        "alt": "Cursor hover event triggering moderate browser prerendering before the user completes a link click"
+      },
+      "content": "Predicting a user's next click just 200 milliseconds ahead of navigation erases network wait time completely. Configuring moderate Speculation Rules prerenders hovered internal links safely while respecting Save-Data headers and server rate limits.",
+      "seo": {
+        "metaTitle": "Instant Page Loads with Speculation Rules API",
+        "metaDescription": "Accelerate multi-page navigation to near-zero latency using browser Speculation Rules that safely prerender hovered internal URLs.",
+        "canonical": "https://yourtechblog.example/web-engineering/speculation-rules-navigation",
+        "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+      },
+      "llm": {
+        "tldr": "Moderate Speculation Rules prerender hovered internal links ahead of clicks for near-instant browser navigation.",
+        "entities": [
+          "Speculation Rules API",
+          "Prerendering",
+          "Web Performance"
+        ]
+      },
+      "schemaMarkup": {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "Smart Speculation Rules for Near-Instant Page Navigations",
+        "author": {
+          "@type": "Person",
+          "name": "Sofia Morales"
+        },
+        "datePublished": "2026-12-10",
+        "articleSection": "Web Engineering",
+        "timeRequired": "PT5M"
+      }
+    },
+    {
+      "id": 41,
+      "slug": "memory-safe-embedded-rust",
+      "title": "Writing Memory-Safe Microcontroller Firmware in Embedded Rust",
+      "curationLabel": "Latest",
+      "category": "Edge & IoT",
+      "categorySlug": "edge-iot",
+      "author": {
+        "name": "Kenji Sato",
+        "image": "/assets/authors/kenji-sato.webp"
+      },
+      "date": "2026-12-11",
+      "readMinutes": 8,
+      "image": {
+        "title": "Embedded Rust Peripheral HAL",
+        "alt": "Microcontroller pinout diagram showing compile-time ownership checks on SPI and UART buses"
+      },
+      "content": "Buffer overflows and shared peripheral race conditions are notoriously hard to reproduce on deployed field sensors. Embedded Rust's type-state HAL enforces exclusive hardware pin ownership at compile time with zero garbage-collection pauses.",
+      "seo": {
+        "metaTitle": "Memory-Safe Firmware with Embedded Rust HAL",
+        "metaDescription": "Prevent buffer overflows and pin conflicts on microcontrollers using Embedded Rust's zero-cost type-state peripheral ownership model.",
+        "canonical": "https://yourtechblog.example/edge-iot/memory-safe-embedded-rust",
+        "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+      },
+      "llm": {
+        "tldr": "Embedded Rust uses compile-time ownership and type-state HALs to eliminate memory bugs and bus races on MCUs.",
+        "entities": [
+          "Embedded Rust",
+          "Firmware",
+          "Microcontrollers"
+        ]
+      },
+      "schemaMarkup": {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "Writing Memory-Safe Microcontroller Firmware in Embedded Rust",
+        "author": {
+          "@type": "Person",
+          "name": "Kenji Sato"
+        },
+        "datePublished": "2026-12-11",
+        "articleSection": "Edge & IoT",
+        "timeRequired": "PT8M"
+      }
+    },
+    {
+      "id": 42,
+      "slug": "resilient-thread-matter-mesh",
+      "title": "Designing Resilient Thread and Matter Mesh Networks at Home",
+      "curationLabel": "Featured",
+      "category": "Edge & IoT",
+      "categorySlug": "edge-iot",
+      "author": {
+        "name": "Elena Vance",
+        "image": "/assets/authors/elena-vance.webp"
+      },
+      "date": "2026-12-04",
+      "readMinutes": 7,
+      "image": {
+        "title": "Thread Border Router Mesh Topology",
+        "alt": "Smart home floorplan illustrating self-healing IPv6 Thread mesh hops between battery sensors and border routers"
+      },
+      "content": "Crowded 2.4GHz Wi-Fi routers struggle when dozens of smart bulbs and sensors constantly reconnect. Low-power IPv6 Thread meshes pair with local Matter controllers so light switches respond in milliseconds even when the residential ISP drops offline.",
+      "seo": {
+        "metaTitle": "Build Reliable Matter & Thread Smart Home Meshes",
+        "metaDescription": "Architect fast, offline-capable smart home networks using self-healing IPv6 Thread meshes and local Matter border routers.",
+        "canonical": "https://yourtechblog.example/edge-iot/resilient-thread-matter-mesh",
+        "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+      },
+      "llm": {
+        "tldr": "IPv6 Thread meshes and local Matter controllers keep smart devices responsive offline while decongesting home Wi-Fi.",
+        "entities": [
+          "Matter",
+          "Thread",
+          "Smart Home Mesh"
+        ]
+      },
+      "schemaMarkup": {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "Designing Resilient Thread and Matter Mesh Networks at Home",
+        "author": {
+          "@type": "Person",
+          "name": "Elena Vance"
+        },
+        "datePublished": "2026-12-04",
+        "articleSection": "Edge & IoT",
+        "timeRequired": "PT7M"
+      }
+    },
+    {
+      "id": 43,
+      "slug": "tinyml-predictive-maintenance",
+      "title": "TinyML Predictive Maintenance on Factory Vibration Sensors",
+      "curationLabel": "Trending",
+      "category": "Edge & IoT",
+      "categorySlug": "edge-iot",
+      "author": {
+        "name": "Priya Nair",
+        "image": "/assets/authors/priya-nair.webp"
+      },
+      "date": "2026-12-08",
+      "readMinutes": 8,
+      "image": {
+        "title": "Edge Vibration Anomaly Spectrum",
+        "alt": "Industrial motor bearing accelerometer spectrogram flagging early wear locally on a Cortex-M chip"
+      },
+      "content": "Streaming kilohertz accelerometer data from hundreds of factory motors straight to the cloud overwhelms plant gateways. Running an integer-quantized anomaly classifier right on the sensor MCU transmits only compact wear alerts and extends battery life to years.",
+      "seo": {
+        "metaTitle": "TinyML Vibration Monitoring for Predictive IoT",
+        "metaDescription": "Detect industrial motor bearing wear early by running quantized TinyML anomaly models directly on low-power factory sensors.",
+        "canonical": "https://yourtechblog.example/edge-iot/tinyml-predictive-maintenance",
+        "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+      },
+      "llm": {
+        "tldr": "On-sensor integer TinyML classifiers detect motor bearing faults locally, eliminating raw high-frequency cloud uploads.",
+        "entities": [
+          "TinyML",
+          "Predictive Maintenance",
+          "Industrial IoT"
+        ]
+      },
+      "schemaMarkup": {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "TinyML Predictive Maintenance on Factory Vibration Sensors",
+        "author": {
+          "@type": "Person",
+          "name": "Priya Nair"
+        },
+        "datePublished": "2026-12-08",
+        "articleSection": "Edge & IoT",
+        "timeRequired": "PT8M"
+      }
+    },
+    {
+      "id": 44,
+      "slug": "safe-ab-ota-firmware-updates",
+      "title": "Safe A/B Over-the-Air Firmware Updates for Remote Fleets",
+      "curationLabel": "Popular",
+      "category": "Edge & IoT",
+      "categorySlug": "edge-iot",
+      "author": {
+        "name": "Marcus Thorne",
+        "image": "/assets/authors/marcus-thorne.webp"
+      },
+      "date": "2026-11-22",
+      "readMinutes": 7,
+      "image": {
+        "title": "Dual-Slot OTA Flash Partition Layout",
+        "alt": "Flash memory map showing active Slot A, staged Slot B image, and watchdog rollback trigger"
+      },
+      "content": "One corrupted firmware flash on a rooftop solar gateway can turn a cheap patch into an expensive truck roll. Dual A/B flash partitions paired with cryptographic signature checks and hardware watchdog rollbacks guarantee devices recover cleanly if a new build hangs.",
+      "seo": {
+        "metaTitle": "Bulletproof A/B OTA Firmware Updates for IoT",
+        "metaDescription": "Prevent bricked field devices during OTA rollouts using dual A/B flash partitions, signed images, and automated watchdog rollbacks.",
+        "canonical": "https://yourtechblog.example/edge-iot/safe-ab-ota-firmware-updates",
+        "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+      },
+      "llm": {
+        "tldr": "Dual A/B flash slots, signature verification, and hardware watchdogs prevent bricked IoT devices during OTA updates.",
+        "entities": [
+          "OTA Updates",
+          "Embedded Bootloader",
+          "Fleet Management"
+        ]
+      },
+      "schemaMarkup": {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "Safe A/B Over-the-Air Firmware Updates for Remote Fleets",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Thorne"
+        },
+        "datePublished": "2026-11-22",
+        "articleSection": "Edge & IoT",
+        "timeRequired": "PT7M"
+      }
+    },
+    {
+      "id": 45,
+      "slug": "lorawan-five-year-power-budget",
+      "title": "LoRaWAN Power Budgeting for Five-Year Agricultural Sensors",
+      "curationLabel": "Popular",
+      "category": "Edge & IoT",
+      "categorySlug": "edge-iot",
+      "author": {
+        "name": "David Okafor",
+        "image": "/assets/authors/david-okafor.webp"
+      },
+      "date": "2026-11-17",
+      "readMinutes": 6,
+      "image": {
+        "title": "LoRaWAN Duty Cycle Current Profile",
+        "alt": "Oscilloscope power trace highlighting microamp deep sleep interrupted by brief LoRa transmit bursts"
+      },
+      "content": "Long-range farm soil probes die prematurely when poorly tuned spreading factors keep radios awake too long. Optimizing adaptive data rates, batching payload frames in CBOR, and cutting quiescent regulator leakage stretches a single lithium cell past five years.",
+      "seo": {
+        "metaTitle": "LoRaWAN Battery Optimization for 5-Year IoT Nodes",
+        "metaDescription": "Extend remote LoRaWAN sensor battery life past five years with adaptive data rates, compact CBOR payloads, and deep-sleep tuning.",
+        "canonical": "https://yourtechblog.example/edge-iot/lorawan-five-year-power-budget",
+        "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+      },
+      "llm": {
+        "tldr": "Adaptive data rates, CBOR payload packing, and microamp sleep optimization achieve 5+ year LoRaWAN sensor battery life.",
+        "entities": [
+          "LoRaWAN",
+          "Low-Power IoT",
+          "CBOR"
+        ]
+      },
+      "schemaMarkup": {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "LoRaWAN Power Budgeting for Five-Year Agricultural Sensors",
+        "author": {
+          "@type": "Person",
+          "name": "David Okafor"
+        },
+        "datePublished": "2026-11-17",
+        "articleSection": "Edge & IoT",
+        "timeRequired": "PT6M"
+      }
+    },
+    {
+      "id": 46,
+      "slug": "privacy-first-edge-video-analytics",
+      "title": "Edge Video Analytics Without Streaming Raw Feeds to the Cloud",
+      "curationLabel": "Trending",
+      "category": "Edge & IoT",
+      "categorySlug": "edge-iot",
+      "author": {
+        "name": "Sofia Morales",
+        "image": "/assets/authors/sofia-morales.webp"
+      },
+      "date": "2026-12-03",
+      "readMinutes": 7,
+      "image": {
+        "title": "Privacy-First Edge Vision Pipeline",
+        "alt": "Retail gateway extracting anonymous foot-traffic counts locally while discarding raw camera frames"
+      },
+      "content": "Backhauling 4K camera streams from distributed retail stores burns LTE data caps and creates severe privacy liabilities. Processing object detection on fanless edge boxes discards raw pixels in RAM and forwards only anonymized JSON count telemetry.",
+      "seo": {
+        "metaTitle": "Privacy-First Edge Video Analytics Architecture",
+        "metaDescription": "Process camera streams locally on edge gateways to extract anonymous analytics while cutting bandwidth costs and protecting privacy.",
+        "canonical": "https://yourtechblog.example/edge-iot/privacy-first-edge-video-analytics",
+        "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+      },
+      "llm": {
+        "tldr": "Local edge vision boxes discard raw video in RAM and emit only anonymized JSON counts, slashing bandwidth and privacy risk.",
+        "entities": [
+          "Edge Vision",
+          "Computer Vision",
+          "Privacy by Design"
+        ]
+      },
+      "schemaMarkup": {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "Edge Video Analytics Without Streaming Raw Feeds to the Cloud",
+        "author": {
+          "@type": "Person",
+          "name": "Sofia Morales"
+        },
+        "datePublished": "2026-12-03",
+        "articleSection": "Edge & IoT",
+        "timeRequired": "PT7M"
+      }
+    },
+    {
+      "id": 47,
+      "slug": "store-and-forward-mqtt-patterns",
+      "title": "Store-and-Forward MQTT Patterns for Intermittently Connected Ships",
+      "curationLabel": "Latest",
+      "category": "Edge & IoT",
+      "categorySlug": "edge-iot",
+      "author": {
+        "name": "Aarav Mehta",
+        "image": "/assets/authors/aarav-mehta.webp"
+      },
+      "date": "2026-12-09",
+      "readMinutes": 7,
+      "image": {
+        "title": "Maritime MQTT Edge Broker Buffer",
+        "alt": "Vessel local broker buffering telemetry to NVMe disk during satellite blackout then syncing via MQTT 5"
+      },
+      "content": "Maritime and remote rail assets drop satellite links for hours without warning. Deploying a local MQTT 5 bridge with disk-backed ring buffers and topic priority tiers ensures alarms transmit first the moment connectivity returns.",
+      "seo": {
+        "metaTitle": "Offline-Resilient MQTT 5 Store-and-Forward IoT",
+        "metaDescription": "Keep telemetry intact across satellite blackouts using local MQTT 5 edge brokers, disk ring buffers, and priority-tiered sync queues.",
+        "canonical": "https://yourtechblog.example/edge-iot/store-and-forward-mqtt-patterns",
+        "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+      },
+      "llm": {
+        "tldr": "Local MQTT 5 bridges with disk ring buffers and priority queues preserve telemetry across long connectivity blackouts.",
+        "entities": [
+          "MQTT 5",
+          "Store-and-Forward",
+          "Maritime IoT"
+        ]
+      },
+      "schemaMarkup": {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "Store-and-Forward MQTT Patterns for Intermittently Connected Ships",
+        "author": {
+          "@type": "Person",
+          "name": "Aarav Mehta"
+        },
+        "datePublished": "2026-12-09",
+        "articleSection": "Edge & IoT",
+        "timeRequired": "PT7M"
+      }
+    },
+    {
+      "id": 48,
+      "slug": "hardware-root-of-trust-provisioning",
+      "title": "Hardware Root of Trust: Provisioning Secure Elements at Scale",
+      "curationLabel": "Featured",
+      "category": "Edge & IoT",
+      "categorySlug": "edge-iot",
+      "author": {
+        "name": "Hannah Lindqvist",
+        "image": "/assets/authors/hannah-lindqvist.webp"
+      },
+      "date": "2026-11-26",
+      "readMinutes": 8,
+      "image": {
+        "title": "Factory Secure Element Provisioning",
+        "alt": "Manufacturing line diagram burning unique X.509 device certificates into tamper-resistant secure elements"
+      },
+      "content": "Flashing one shared Wi-Fi password or private key across an entire hardware batch turns a single extracted board into a fleet-wide compromise. Binding per-device X.509 certificates inside tamper-resistant secure elements automates zero-touch cloud onboarding safely.",
+      "seo": {
+        "metaTitle": "IoT Device Identity with Hardware Secure Elements",
+        "metaDescription": "Eliminate shared firmware keys by provisioning unique X.509 certificates inside hardware secure elements for zero-touch IoT onboarding.",
+        "canonical": "https://yourtechblog.example/edge-iot/hardware-root-of-trust-provisioning",
+        "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+      },
+      "llm": {
+        "tldr": "Per-device X.509 keys inside hardware secure elements prevent fleet-wide cloning and enable zero-touch cloud registration.",
+        "entities": [
+          "Hardware Root of Trust",
+          "Secure Element",
+          "X.509"
+        ]
+      },
+      "schemaMarkup": {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "Hardware Root of Trust: Provisioning Secure Elements at Scale",
+        "author": {
+          "@type": "Person",
+          "name": "Hannah Lindqvist"
+        },
+        "datePublished": "2026-11-26",
+        "articleSection": "Edge & IoT",
+        "timeRequired": "PT8M"
+      }
+    },
+    {
+      "id": 49,
+      "slug": "satellite-direct-to-device-ntn",
+      "title": "Satellite Direct-to-Device IoT: When NTN Beats Cellular",
+      "curationLabel": "Trending",
+      "category": "Edge & IoT",
+      "categorySlug": "edge-iot",
+      "author": {
+        "name": "Kenji Sato",
+        "image": "/assets/authors/kenji-sato.webp"
+      },
+      "date": "2026-12-02",
+      "readMinutes": 6,
+      "image": {
+        "title": "3GPP NTN Satellite vs Cellular Coverage",
+        "alt": "Coverage map illustrating low-earth-orbit NTN fallback extending NB-IoT tracking across oceans and deserts"
+      },
+      "content": "Dual-mode 3GPP Non-Terrestrial Network modems let standard NB-IoT asset trackers fall back seamlessly to low-earth-orbit satellites outside cell tower range. Understanding pass windows and message payload limits prevents surprise roaming overages in remote logistics.",
+      "seo": {
+        "metaTitle": "Satellite NTN IoT: Architecture & Cost Guide",
+        "metaDescription": "Evaluate 3GPP Non-Terrestrial Network modems to keep remote NB-IoT trackers connected globally when terrestrial cellular drops.",
+        "canonical": "https://yourtechblog.example/edge-iot/satellite-direct-to-device-ntn",
+        "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+      },
+      "llm": {
+        "tldr": "3GPP NTN modems give NB-IoT trackers seamless satellite fallback outside cellular zones when tuned for compact bursts.",
+        "entities": [
+          "3GPP NTN",
+          "Satellite IoT",
+          "NB-IoT"
+        ]
+      },
+      "schemaMarkup": {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "Satellite Direct-to-Device IoT: When NTN Beats Cellular",
+        "author": {
+          "@type": "Person",
+          "name": "Kenji Sato"
+        },
+        "datePublished": "2026-12-02",
+        "articleSection": "Edge & IoT",
+        "timeRequired": "PT6M"
+      }
+    },
+    {
+      "id": 50,
+      "slug": "digital-twins-webtransport",
+      "title": "Real-Time Digital Twins Synchronized Over WebTransport",
+      "curationLabel": "Latest",
+      "category": "Edge & IoT",
+      "categorySlug": "edge-iot",
+      "author": {
+        "name": "Elena Vance",
+        "image": "/assets/authors/elena-vance.webp"
+      },
+      "date": "2026-12-10",
+      "readMinutes": 7,
+      "image": {
+        "title": "WebTransport Digital Twin Pipeline",
+        "alt": "Robotic arm telemetry streaming via unreliable WebTransport datagrams to a 3D browser twin"
+      },
+      "content": "Head-of-line blocking over TCP WebSockets causes robotic telemetry visualizations to stutter whenever a single packet drops. Streaming high-frequency joint coordinates over WebTransport unreliable datagrams keeps browser-based digital twins silky smooth on lossy warehouse Wi-Fi.",
+      "seo": {
+        "metaTitle": "Low-Latency IoT Digital Twins via WebTransport",
+        "metaDescription": "Eliminate TCP head-of-line stutter in browser digital twins by streaming live sensor coordinates over WebTransport datagrams.",
+        "canonical": "https://yourtechblog.example/edge-iot/digital-twins-webtransport",
+        "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+      },
+      "llm": {
+        "tldr": "WebTransport unreliable datagrams eliminate TCP head-of-line blocking for real-time 3D browser digital twins.",
+        "entities": [
+          "WebTransport",
+          "Digital Twins",
+          "QUIC"
+        ]
+      },
+      "schemaMarkup": {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "Real-Time Digital Twins Synchronized Over WebTransport",
+        "author": {
+          "@type": "Person",
+          "name": "Elena Vance"
+        },
+        "datePublished": "2026-12-10",
+        "articleSection": "Edge & IoT",
+        "timeRequired": "PT7M"
+      }
+    },
+    {
+      "id": 51,
+      "slug": "ucie-chiplet-interconnects",
+      "title": "Why Chiplet Interconnects (UCIe) Are Reshaping Server Silicon",
+      "curationLabel": "Latest",
+      "category": "Hardware & Quantum",
+      "categorySlug": "quantum-hardware",
+      "author": {
+        "name": "Marcus Thorne",
+        "image": "/assets/authors/marcus-thorne.webp"
+      },
+      "date": "2026-12-11",
+      "readMinutes": 8,
+      "image": {
+        "title": "UCIe Multi-Die Server Package",
+        "alt": "Cross-section of an advanced interposer linking compute, I/O, and AI accelerator chiplets via UCIe"
+      },
+      "content": "Monolithic server dies near the reticle limit suffer steep yield losses as transistor nodes shrink. Standardized UCIe die-to-die interconnects let architects mix cutting-edge compute tiles with mature I/O silicon in one package, boosting yields and speeding custom accelerator tape-outs.",
+      "seo": {
+        "metaTitle": "UCIe Chiplet Architecture in Modern Server CPUs",
+        "metaDescription": "Explore how Universal Chiplet Interconnect Express (UCIe) improves silicon yields and enables modular custom AI server packages.",
+        "canonical": "https://yourtechblog.example/quantum-hardware/ucie-chiplet-interconnects",
+        "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+      },
+      "llm": {
+        "tldr": "UCIe die-to-die interconnects improve yield and modularity by mixing leading-edge compute tiles with mature I/O chiplets.",
+        "entities": [
+          "UCIe",
+          "Chiplets",
+          "Semiconductor Packaging"
+        ]
+      },
+      "schemaMarkup": {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "Why Chiplet Interconnects (UCIe) Are Reshaping Server Silicon",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Thorne"
+        },
+        "datePublished": "2026-12-11",
+        "articleSection": "Hardware & Quantum",
+        "timeRequired": "PT8M"
+      }
+    },
+    {
+      "id": 52,
+      "slug": "logical-qubits-error-threshold",
+      "title": "Logical Qubits Explained: Crossing the Quantum Error Threshold",
+      "curationLabel": "Featured",
+      "category": "Hardware & Quantum",
+      "categorySlug": "quantum-hardware",
+      "author": {
+        "name": "Sofia Morales",
+        "image": "/assets/authors/sofia-morales.webp"
+      },
+      "date": "2026-12-06",
+      "readMinutes": 9,
+      "image": {
+        "title": "Surface Code Logical Qubit Lattice",
+        "alt": "2D grid of physical data and stabilizer qubits suppressing bit-flip and phase-flip noise"
+      },
+      "content": "Raw physical qubits decohere far too quickly for deep chemistry or optimization circuits. Encoding single logical qubits across grids of physical qubits with real-time syndrome decoders finally allows error rates to drop exponentially as chip scale grows.",
+      "seo": {
+        "metaTitle": "Logical Qubits & Quantum Error Correction Guide",
+        "metaDescription": "Understand how surface codes and real-time syndrome decoders turn noisy physical qubits into fault-tolerant logical qubits.",
+        "canonical": "https://yourtechblog.example/quantum-hardware/logical-qubits-error-threshold",
+        "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+      },
+      "llm": {
+        "tldr": "Surface-code logical qubits suppress noise exponentially below threshold using real-time syndrome decoding.",
+        "entities": [
+          "Logical Qubits",
+          "Quantum Error Correction",
+          "Surface Codes"
+        ]
+      },
+      "schemaMarkup": {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "Logical Qubits Explained: Crossing the Quantum Error Threshold",
+        "author": {
+          "@type": "Person",
+          "name": "Sofia Morales"
+        },
+        "datePublished": "2026-12-06",
+        "articleSection": "Hardware & Quantum",
+        "timeRequired": "PT9M"
+      }
+    },
+    {
+      "id": 53,
+      "slug": "co-packaged-silicon-photonics",
+      "title": "Co-Packaged Silicon Photonics for AI Cluster Networking",
+      "curationLabel": "Trending",
+      "category": "Hardware & Quantum",
+      "categorySlug": "quantum-hardware",
+      "author": {
+        "name": "David Okafor",
+        "image": "/assets/authors/david-okafor.webp"
+      },
+      "date": "2026-12-08",
+      "readMinutes": 7,
+      "image": {
+        "title": "Co-Packaged Optical Switch Substrate",
+        "alt": "Server switch package integrating laser optical engines millimeters from silicon serdes lanes"
+      },
+      "content": "Copper traces hit brutal signal attenuation and heat ceilings above 224G per lane inside dense AI racks. Moving optical transceivers directly onto the switch substrate via co-packaged photonics slashes rack networking power while unlocking multi-terabit interconnects.",
+      "seo": {
+        "metaTitle": "Co-Packaged Silicon Photonics in AI Data Centers",
+        "metaDescription": "See how co-packaged optical engines overcome copper trace limits to cut power and scale multi-terabit AI cluster interconnects.",
+        "canonical": "https://yourtechblog.example/quantum-hardware/co-packaged-silicon-photonics",
+        "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+      },
+      "llm": {
+        "tldr": "Co-packaged photonics move optical engines onto switch substrates, cutting SerDes power and overcoming copper limits.",
+        "entities": [
+          "Silicon Photonics",
+          "Co-Packaged Optics",
+          "AI Networking"
+        ]
+      },
+      "schemaMarkup": {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "Co-Packaged Silicon Photonics for AI Cluster Networking",
+        "author": {
+          "@type": "Person",
+          "name": "David Okafor"
+        },
+        "datePublished": "2026-12-08",
+        "articleSection": "Hardware & Quantum",
+        "timeRequired": "PT7M"
+      }
+    },
+    {
+      "id": 54,
+      "slug": "riscv-vector-data-centers",
+      "title": "RISC-V Vector Extensions Stepping Into Data Center Workloads",
+      "curationLabel": "Popular",
+      "category": "Hardware & Quantum",
+      "categorySlug": "quantum-hardware",
+      "author": {
+        "name": "Kenji Sato",
+        "image": "/assets/authors/kenji-sato.webp"
+      },
+      "date": "2026-11-23",
+      "readMinutes": 7,
+      "image": {
+        "title": "RISC-V Vector Length Agnostic Core",
+        "alt": "Processor pipeline executing vector-length-agnostic RVV 1.0 instructions across wide SIMD lanes"
+      },
+      "content": "Open-standard RISC-V processors have matured well beyond tiny embedded controllers into serious cloud and accelerator hosts. Vector-length-agnostic RVV 1.0 instructions let compiled media and matrix binaries scale automatically onto wider silicon without recompilation.",
+      "seo": {
+        "metaTitle": "RISC-V Vector Extensions (RVV) in Data Centers",
+        "metaDescription": "Learn how open-standard RISC-V server chips and vector-length-agnostic RVV 1.0 instructions scale matrix and media workloads.",
+        "canonical": "https://yourtechblog.example/quantum-hardware/riscv-vector-data-centers",
+        "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+      },
+      "llm": {
+        "tldr": "Vector-length-agnostic RVV 1.0 lets RISC-V server binaries scale automatically across wider SIMD widths without recompiling.",
+        "entities": [
+          "RISC-V",
+          "RVV 1.0",
+          "Server Silicon"
+        ]
+      },
+      "schemaMarkup": {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "RISC-V Vector Extensions Stepping Into Data Center Workloads",
+        "author": {
+          "@type": "Person",
+          "name": "Kenji Sato"
+        },
+        "datePublished": "2026-11-23",
+        "articleSection": "Hardware & Quantum",
+        "timeRequired": "PT7M"
+      }
+    },
+    {
+      "id": 55,
+      "slug": "direct-to-chip-liquid-cooling",
+      "title": "Direct-to-Chip Liquid Cooling Engineering for 100kW Racks",
+      "curationLabel": "Trending",
+      "category": "Hardware & Quantum",
+      "categorySlug": "quantum-hardware",
+      "author": {
+        "name": "Hannah Lindqvist",
+        "image": "/assets/authors/hannah-lindqvist.webp"
+      },
+      "date": "2026-12-04",
+      "readMinutes": 8,
+      "image": {
+        "title": "Direct-to-Chip Cold Plate Manifold",
+        "alt": "High-density server rack showing quick-disconnect coolant manifolds feeding GPU cold plates"
+      },
+      "content": "Air cooling hits thermodynamic walls once next-generation AI racks surpass 60 to 100 kilowatts per cabinet. Direct-to-chip warm-water cold plates capture over 75% of thermal load silently, enabling facility heat reuse while cutting chiller electricity sharply.",
+      "seo": {
+        "metaTitle": "Direct-to-Chip Liquid Cooling for 100kW AI Racks",
+        "metaDescription": "Design high-density AI data centers using direct-to-chip warm-water cold plates to cool 100kW racks and slash chiller power.",
+        "canonical": "https://yourtechblog.example/quantum-hardware/direct-to-chip-liquid-cooling",
+        "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+      },
+      "llm": {
+        "tldr": "Warm-water direct-to-chip cold plates handle 100kW AI racks while removing >75% of heat with far lower chiller spend.",
+        "entities": [
+          "Liquid Cooling",
+          "Cold Plates",
+          "Data Center Thermal"
+        ]
+      },
+      "schemaMarkup": {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "Direct-to-Chip Liquid Cooling Engineering for 100kW Racks",
+        "author": {
+          "@type": "Person",
+          "name": "Hannah Lindqvist"
+        },
+        "datePublished": "2026-12-04",
+        "articleSection": "Hardware & Quantum",
+        "timeRequired": "PT8M"
+      }
+    },
+    {
+      "id": 56,
+      "slug": "cxl-memory-pooling",
+      "title": "CXL Memory Pooling: Breaking DRAM Stranding in Cloud Fleets",
+      "curationLabel": "Popular",
+      "category": "Hardware & Quantum",
+      "categorySlug": "quantum-hardware",
+      "author": {
+        "name": "Aarav Mehta",
+        "image": "/assets/authors/aarav-mehta.webp"
+      },
+      "date": "2026-11-18",
+      "readMinutes": 7,
+      "image": {
+        "title": "CXL 3.0 Pooled Memory Fabric",
+        "alt": "Rack topology showing multiple server hosts dynamically leasing coherent DRAM from a shared CXL pool"
+      },
+      "content": "Memory accounts for nearly half of modern server build costs, yet large slices sit stranded on CPU-bound hosts. Compute Express Link (CXL) memory pooling dynamically allocates cache-coherent DRAM across neighboring servers, raising fleet utilization without overbuying DIMMs.",
+      "seo": {
+        "metaTitle": "CXL Memory Pooling to End Stranded Server DRAM",
+        "metaDescription": "Cut cloud server build costs by dynamically sharing cache-coherent DRAM across hosts with Compute Express Link (CXL) memory pools.",
+        "canonical": "https://yourtechblog.example/quantum-hardware/cxl-memory-pooling",
+        "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+      },
+      "llm": {
+        "tldr": "CXL memory pooling lets servers dynamically lease coherent DRAM across a rack, eliminating stranded memory spend.",
+        "entities": [
+          "CXL",
+          "Memory Pooling",
+          "Server Architecture"
+        ]
+      },
+      "schemaMarkup": {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "CXL Memory Pooling: Breaking DRAM Stranding in Cloud Fleets",
+        "author": {
+          "@type": "Person",
+          "name": "Aarav Mehta"
+        },
+        "datePublished": "2026-11-18",
+        "articleSection": "Hardware & Quantum",
+        "timeRequired": "PT7M"
+      }
+    },
+    {
+      "id": 57,
+      "slug": "neutral-atom-vs-superconducting",
+      "title": "Neutral Atom vs. Superconducting Qubits: Architectural Trade-Offs",
+      "curationLabel": "Featured",
+      "category": "Hardware & Quantum",
+      "categorySlug": "quantum-hardware",
+      "author": {
+        "name": "Priya Nair",
+        "image": "/assets/authors/priya-nair.webp"
+      },
+      "date": "2026-11-29",
+      "readMinutes": 9,
+      "image": {
+        "title": "Quantum Modality Architecture Matrix",
+        "alt": "Comparison diagram contrasting cryogenic superconducting transmon grids with laser-tweezed neutral atom arrays"
+      },
+      "content": "Superconducting chips deliver nanosecond gate speeds inside dilution refrigerators, yet remain constrained by fixed nearest-neighbor wiring. Neutral atom arrays run slower gates but use optical tweezers to shuttle qubits physically, unlocking flexible connectivity for LDPC error codes.",
+      "seo": {
+        "metaTitle": "Neutral Atom vs Superconducting Quantum Chips",
+        "metaDescription": "Compare gate speed, qubit connectivity, cryogenics, and error-correction scaling between neutral atom and superconducting processors.",
+        "canonical": "https://yourtechblog.example/quantum-hardware/neutral-atom-vs-superconducting",
+        "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+      },
+      "llm": {
+        "tldr": "Superconducting chips excel at fast gates, while neutral atoms enable dynamic qubit shuttling for flexible error codes.",
+        "entities": [
+          "Neutral Atoms",
+          "Superconducting Qubits",
+          "Quantum Hardware"
+        ]
+      },
+      "schemaMarkup": {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "Neutral Atom vs. Superconducting Qubits: Architectural Trade-Offs",
+        "author": {
+          "@type": "Person",
+          "name": "Priya Nair"
+        },
+        "datePublished": "2026-11-29",
+        "articleSection": "Hardware & Quantum",
+        "timeRequired": "PT9M"
+      }
+    },
+    {
+      "id": 58,
+      "slug": "hbm4-stack-design",
+      "title": "HBM4 Stack Design: Solving the Memory Bandwidth Wall",
+      "curationLabel": "Latest",
+      "category": "Hardware & Quantum",
+      "categorySlug": "quantum-hardware",
+      "author": {
+        "name": "Marcus Thorne",
+        "image": "/assets/authors/marcus-thorne.webp"
+      },
+      "date": "2026-12-09",
+      "readMinutes": 6,
+      "image": {
+        "title": "HBM4 2048-Bit Memory Stack",
+        "alt": "Cutaway illustration of 12-high DRAM dies stacked atop a custom logic base die via through-silicon vias"
+      },
+      "content": "Transformer decoding spends more cycles waiting on weight transfers than performing actual matrix math. Doubling interface width to 2048 bits and integrating custom logic directly into the HBM4 base die lifts per-stack bandwidth while curbing energy per bit moved.",
+      "seo": {
+        "metaTitle": "HBM4 Architecture: Fixing the AI Bandwidth Wall",
+        "metaDescription": "Explore how HBM4's 2048-bit interface and custom logic base die accelerate memory-bound AI inference while lowering energy per bit.",
+        "canonical": "https://yourtechblog.example/quantum-hardware/hbm4-stack-design",
+        "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+      },
+      "llm": {
+        "tldr": "HBM4 doubles bus width to 2048 bits with a custom base die to relieve memory-bound LLM inference bottlenecks.",
+        "entities": [
+          "HBM4",
+          "Memory Bandwidth",
+          "AI Accelerators"
+        ]
+      },
+      "schemaMarkup": {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "HBM4 Stack Design: Solving the Memory Bandwidth Wall",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Thorne"
+        },
+        "datePublished": "2026-12-09",
+        "articleSection": "Hardware & Quantum",
+        "timeRequired": "PT6M"
+      }
+    },
+    {
+      "id": 59,
+      "slug": "neuromorphic-spiking-chips",
+      "title": "Neuromorphic Spiking Chips for Micro-Watt Always-On Sensing",
+      "curationLabel": "Trending",
+      "category": "Hardware & Quantum",
+      "categorySlug": "quantum-hardware",
+      "author": {
+        "name": "Elena Vance",
+        "image": "/assets/authors/elena-vance.webp"
+      },
+      "date": "2026-12-01",
+      "readMinutes": 6,
+      "image": {
+        "title": "Event-Driven Spiking Neural Chip",
+        "alt": "Chip layout firing asynchronous voltage spikes only when audio or event-camera pixels change"
+      },
+      "content": "Clocked neural processors burn milliwatts evaluating static frames even when nothing moves in front of a sensor. Event-driven neuromorphic chips compute only on sparse input spikes, running keyword spotting and gesture detection continuously on micro-watts.",
+      "seo": {
+        "metaTitle": "Neuromorphic Chips for Micro-Watt Edge AI",
+        "metaDescription": "Discover how event-driven spiking neural hardware runs always-on audio and vision sensing at micro-watt power budgets.",
+        "canonical": "https://yourtechblog.example/quantum-hardware/neuromorphic-spiking-chips",
+        "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+      },
+      "llm": {
+        "tldr": "Asynchronous spiking neuromorphic chips compute only on input changes, enabling always-on sensing at micro-watt power.",
+        "entities": [
+          "Neuromorphic Computing",
+          "Spiking Neural Networks",
+          "Low Power"
+        ]
+      },
+      "schemaMarkup": {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "Neuromorphic Spiking Chips for Micro-Watt Always-On Sensing",
+        "author": {
+          "@type": "Person",
+          "name": "Elena Vance"
+        },
+        "datePublished": "2026-12-01",
+        "articleSection": "Hardware & Quantum",
+        "timeRequired": "PT6M"
+      }
+    },
+    {
+      "id": 60,
+      "slug": "backside-power-delivery-sub-2nm",
+      "title": "Backside Power Delivery Networks (BSPDN) at Sub-2nm Nodes",
+      "curationLabel": "Latest",
+      "category": "Hardware & Quantum",
+      "categorySlug": "quantum-hardware",
+      "author": {
+        "name": "David Okafor",
+        "image": "/assets/authors/david-okafor.webp"
+      },
+      "date": "2026-12-10",
+      "readMinutes": 7,
+      "image": {
+        "title": "Backside Power Delivery Wafer Cross-Section",
+        "alt": "Nanoscale transistor diagram routing thick power rails beneath silicon while keeping signal wiring on top"
+      },
+      "content": "Crowding tiny signal wires and heavy power lines on the same side of a transistor causes severe voltage droop at sub-2nm geometries. Moving power delivery to the wafer's backside clears routing congestion, improves clock frequency, and cuts resistive power loss.",
+      "seo": {
+        "metaTitle": "Backside Power Delivery (BSPDN) at Sub-2nm Nodes",
+        "metaDescription": "Learn how Backside Power Delivery Networks separate power rails from signal wiring to cut IR drop and boost sub-2nm chip clocks.",
+        "canonical": "https://yourtechblog.example/quantum-hardware/backside-power-delivery-sub-2nm",
+        "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+      },
+      "llm": {
+        "tldr": "Routing power rails beneath the silicon wafer eliminates front-side congestion and reduces voltage droop at sub-2nm nodes.",
+        "entities": [
+          "BSPDN",
+          "Sub-2nm Silicon",
+          "Semiconductor Manufacturing"
+        ]
+      },
+      "schemaMarkup": {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "Backside Power Delivery Networks (BSPDN) at Sub-2nm Nodes",
+        "author": {
+          "@type": "Person",
+          "name": "David Okafor"
+        },
+        "datePublished": "2026-12-10",
+        "articleSection": "Hardware & Quantum",
+        "timeRequired": "PT7M"
+      }
+    }
+  ]
+}
